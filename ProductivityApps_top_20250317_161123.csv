@@ -1,0 +1,1862 @@
+post_id,title,author,score,upvote_ratio,num_comments,created_utc,permalink,url,is_self,selftext,flair
+1hpn4f5,Which productivity app user are you?,FrancescoD_ales,2745,0.99,215,2024-12-30 18:53:11,https://www.reddit.com/r/ProductivityApps/comments/1hpn4f5/which_productivity_app_user_are_you/,https://i.redd.it/7d8ip6frlz9e1.png,False,,
+1hsma45,Owners of habit tracking apps this month,FrancescoD_ales,532,0.99,24,2025-01-03 18:48:51,https://www.reddit.com/r/ProductivityApps/comments/1hsma45/owners_of_habit_tracking_apps_this_month/,https://i.redd.it/kqu04zdl4sae1.jpeg,False,,Guide
+1hzjkc4,AI tools for personal productivity,Pio_Sce,261,0.98,58,2025-01-12 15:30:16,https://www.reddit.com/r/ProductivityApps/comments/1hzjkc4/ai_tools_for_personal_productivity/,https://www.reddit.com/r/ProductivityApps/comments/1hzjkc4/ai_tools_for_personal_productivity/,True,"I’ve spent unreasonable amount of time with AI tools and here’s curated list of ones I recommend for productivity:
+
+# General assistants
+
+**ChatGPT** \- You probably know it. It’s a great tool for ideating, brainstorming, document summarization and quick question-answer work.
+
+There’s a desktop app available so you can quickly pop it up by pressing control + space, which makes it even better for productivity.
+
+**Claude** \- Another chat interface, similar to ChatGPT.
+
+It’s a different model provider so the answers and behavior might be different.
+
+From my experience, Claude 3.5 Sonnet is performing better than GPT-4o (but not o1) in tasks that focus on reasoning, code writing and copywriting.
+
+There’s also a desktop app available.
+
+**Gemini** \- Honestly, I’m not even sure where to put it.
+
+It’s Google’s model, one of the most powerful in terms of multimodal capabilities (text, image, audio).
+
+And it’s tailored for your Google Workspace.
+
+Email, docs, spreadsheets, meets, presentation. Anything.
+
+# Research
+
+**Perplexity** \- Perplexity is an AI search engine that provides answers to questions with up-to-date information.
+
+So, forget Google. Use Perplexity to get answers to questions and dive down the rabbit hole.
+
+**Exa AI** \- Exa is another advanced search engine that combines AI-driven neural search with traditional keyword search.
+
+It understands the semantic meaning of queries and documents.
+
+And you can also choose what you want to search: academic articles, news, reports, tweets etc.
+
+# Meetings, calendar and email
+
+**Granola** \- Great AI notepad for meetings.
+
+It’s a desktop app, so there’s no bot joining your meetings.
+
+It automatically transcribes and enhances meeting notes, helping organize and summarize key takeaways and generates action items, follow-up emails, etc.
+
+It also allows you to ask questions about the transcript and get answers.
+
+**Reclaim** \- AI-powered calendar that optimizes for productivity.
+
+Essentially, it automates meetings, tracks tasks, and protects deep work time.
+
+Cool thing is that it syncs with Google Calendar and Slack.
+
+**Cora** \- Batch processing emails is one of the main productivity tactics.
+
+Cora enables that.
+
+You only see emails that you need to respond to.
+
+And it generates automatic replies for you.
+
+All other emails are summarized twice a day.
+
+# Knowledge summarization
+
+**Particle News** \- Short summaries of the daily news. Pretty straightforward.
+
+**Notebook LM** \- Notebook LM helps process and summarize various types of content, such as PDFs, websites, videos, and more.
+
+The cool thing is that it provides insights and connections between topics, cites sources and offers audio summaries.
+
+I use it when the content to read is too long and I’m on the go.
+
+**Napkin** \- For creating visuals from text.
+
+You can easily generate and customize infographics, diagrams etc.
+
+So, if you’re brainstorming, writing or preparing for a presentation, Napkin will work well.
+
+# Writing and brainstorming
+
+**Grammarly** \- Well known grammar checker.
+
+It helps improve writing by focusing on clarity and tone.
+
+Sometimes the Grammarly icon popping up is annoying though.
+
+**Flow** \- Flow helps you write and edit notes by speaking.
+
+And it integrates across all the apps you use, adapts to your tone and style.
+
+Cool tool for just yapping!
+
+# Automations
+
+**Gumloop** \- Think AI-first Zapier, but 100x more powerful.
+
+It's is a platform for automating complex work using AI via a no-code drag and drop interface.
+
+It’s very easy to automate work without needing engineers.
+
+And they have loads of templates.
+
+**Wordware** \- A platform for building AI agents with natural language.
+
+Honestly, for folks who are a bit more technical.
+
+You simply prompt LLM to perform a task for you.
+
+And you can build any integration you want.
+
+If you’re a builder, you can later on connect the agent via API.
+
+
+
+I strongly believe that technology is leverage. And with AI we can be in top 0.1% of people.
+
+If you want bit deeper dive into the topic, I shared that on my substack (available via link in my profile)
+
+
+
+Any other recommendations for apps I could use?",Guide
+1hs5e9a,Upgrade Task Management in 2025,FrancescoD_ales,256,0.99,9,2025-01-03 03:14:54,https://www.reddit.com/r/ProductivityApps/comments/1hs5e9a/upgrade_task_management_in_2025/,https://i.redd.it/9fvnjaryhnae1.jpeg,False,,Guide
+1he5cgn,What's the best productivity app you discovered in 2024?,demind-inc,239,0.98,184,2024-12-14 21:03:23,https://www.reddit.com/r/ProductivityApps/comments/1he5cgn/whats_the_best_productivity_app_you_discovered_in/,https://www.reddit.com/r/ProductivityApps/comments/1he5cgn/whats_the_best_productivity_app_you_discovered_in/,True,"As the year wraps up, l've got to ask-what's the best productivity app you came across this year?
+
+For me, it was Blitzit. Absolutely love what they're doing. Would love to hear your picks too! 
+(Btw I'm building my own tool as well--if you haven't, l'd love for you to give it a look!)",App
+1hnd5yx,What Productivity Apps Are You Using in 2025?,dariushabbasi,223,0.97,168,2024-12-27 17:12:38,https://www.reddit.com/r/ProductivityApps/comments/1hnd5yx/what_productivity_apps_are_you_using_in_2025/,https://www.reddit.com/r/ProductivityApps/comments/1hnd5yx/what_productivity_apps_are_you_using_in_2025/,True,2025 is here! What [productivity tools](https://productivity.directory) are you relying on this year to stay organized and get things done? Any new or niche tools worth trying? Let’s hear your picks!,
+1har5c5, I built an AI secretary and now I can’t live without it,Few_Calligrapher7361,203,0.87,127,2024-12-10 07:46:51,https://www.reddit.com/r/ProductivityApps/comments/1har5c5/i_built_an_ai_secretary_and_now_i_cant_live/,https://www.reddit.com/r/ProductivityApps/comments/1har5c5/i_built_an_ai_secretary_and_now_i_cant_live/,True,"I created [Secretary.my](https://secretary.my) because I was drowning in productivity apps. Now, I just text my iMessage assistant “Remind me at 2pm to check the budget” or “Add a meeting tomorrow at noon,” and it’s done—no extra steps. It handles group reminders, syncs seamlessly with Google Calendar or sends ICS files, and even learns my routine so I don’t have to constantly re-explain my preferences. The best part: I’m not just the founder; I’m the most grateful user. If you’ve been craving a frictionless way to stay on top of everything, give it a shot. Curious what you guys think.",App
+1c87b0d,What apps do you pay for that are worth the money? ,Own_Possibility7044,159,0.96,206,2024-04-20 02:10:13,https://www.reddit.com/r/ProductivityApps/comments/1c87b0d/what_apps_do_you_pay_for_that_are_worth_the_money/,https://www.reddit.com/r/ProductivityApps/comments/1c87b0d/what_apps_do_you_pay_for_that_are_worth_the_money/,True,Curious what apps you pay for that you feel are worth the price. ,
+1h7lvr1,Building an AI-powered to-do list app. Need beta testers ,berkserbet,152,0.95,444,2024-12-06 04:03:06,https://www.reddit.com/r/ProductivityApps/comments/1h7lvr1/building_an_aipowered_todo_list_app_need_beta/,https://i.redd.it/8771nnpsu35e1.png,False,,
+1i69hcs,Tool that’s 2X my productivity,Keische,137,0.95,49,2025-01-21 09:01:48,https://www.reddit.com/r/ProductivityApps/comments/1i69hcs/tool_thats_2x_my_productivity/,https://www.reddit.com/r/ProductivityApps/comments/1i69hcs/tool_thats_2x_my_productivity/,True,"I’ve always struggled with staying focused, and keeping productivity levels high. This especially became an issue l had to address when i became a dev.
+
+So… I researched methods that work for increasing focus and productivity. After trying 100s of different strategies, I found four that worked
+
+1. Lofi/rain sounds
+2. Ambient calming background
+3. Todo lists
+4. Pomodoro timer (counting down in 25min intervals)
+
+I started seeing my output increase using these strategies individually. But it’s only when I started combining them and using them together i saw significant improvement. DOUBLING my output overnight, making me THE most productive person the office.
+
+So, to maximise these benefits, I combined these into a single tool.
+
+People started approaching me in the office asking what I’m using on my second monitor. They then asked if they could use it too. And eventually everyone in the office started using it!
+
+Since it’s been so popular with myself and my colleagues, I’ve made it public ([roomo.me](https://roomo.me/)) and free to use.",
+1c4y7nj,What is the app you built ,Appropriate_Falcon94,100,0.96,114,2024-04-16 03:00:59,https://www.reddit.com/r/ProductivityApps/comments/1c4y7nj/what_is_the_app_you_built/,https://www.reddit.com/r/ProductivityApps/comments/1c4y7nj/what_is_the_app_you_built/,True,"So write reviews of productivity and note taking apps over on Medium. I am asking to hear about the project you are a team of friends created. I have reviewed or talked about the major ones quit a bit but I want to use the Medium platform to show more undiscovered productivity apps. 
+
+
+So you dont pay me for this. You don’t do any promotion either. Just let me know what your app is and I’ll write a fair review of it. 
+
+
+Anyways, if you’re interested let me know in the comments and I’ll give your tool a try. I just hope there is a free version so I can use it for a short time. 
+
+Cheers",Request
+1hxa6r3,I was completely wrong about pomodoro.,Sea-Patience-8628,90,0.98,15,2025-01-09 16:17:40,https://www.reddit.com/r/ProductivityApps/comments/1hxa6r3/i_was_completely_wrong_about_pomodoro/,https://www.reddit.com/r/ProductivityApps/comments/1hxa6r3/i_was_completely_wrong_about_pomodoro/,True,"after my last post and reading your comments, i decided to try pomodoro again and i’ve realized a few things i was missing this whole time
+
+whole my life i’ve been trying different productivity systems. that’s how i managed to rank 1st in my university last year, despite being diagnosed with adhd.
+
+here's what actually happened:
+
+i was doing it wrong. instead of using pomodoro to get work done, i was just staring at the timer counting down. literally watching minutes tick by instead of doing my task. next level adhd...
+
+but here's where it gets interesting:
+
+after that post blew up, some of u actually dropped some knowledge in the comments. so i thought whatever, let's try this again - but this time without being autistic
+
+here's what i learned:
+
+* first problem: i was treating pomodoro like some ancient ritual that couldn't be broken. literally acting like the timer was my boss
+* second issue: caught myself staring at the countdown instead of my screen
+* also: had been using these garbage apps that were giving me more anxiety than my actual deadlines
+
+what actually fixed my brain:
+
+* switched to apps u guys recommended (forest, pomofocus, peazehub) - way less annoying and actually helped
+* stopped being so strict about the timing. sometimes 25 mins works, sometimes u need 40, sometimes ur just in the zone and don’t need a timer
+* quit trying to get perfect streaks like it's some mobile game. you r supposed to work, not speedrun productivity
+
+here's the wild part:
+
+* when u r not being autistic about it, pomodoro actually helps you start working (which was always my biggest problem)
+* think of it like training wheels for ur brain. use them only when u need them
+* some days i use it, other days not at all. and guess what? still getting stuff done
+
+i still believe what i said about not making systems ur whole personality. but i was wrong about throwing everything out. it's like any other tool - u gotta make it work for u, not the other way around.
+
+im still right about one thing: at some point u gotta stop playing with systems and actually do the work.
+
+so, will try to be productive now. maybe with a timer, maybe without. who knows? anyways...",
+1hk1rlm,Listen to your PDFs,qrzte,79,0.96,12,2024-12-22 21:51:49,https://www.reddit.com/r/ProductivityApps/comments/1hk1rlm/listen_to_your_pdfs/,https://www.reddit.com/r/ProductivityApps/comments/1hk1rlm/listen_to_your_pdfs/,True,"Hi everyone, for months I wanted a simple, easy-to-use, and affordable way to convert PDFs into audiobooks. But it’s either the robotic voice from free tools I can’t stand for more than 30 seconds or subscription-based services (looking at you, Speechify) that are expensive, lock me into their app, and have usage limits.
+
+So, I decided to build my own tool. I focused on simplicity, per-file pricing, and high-quality, natural-sounding voices. The audiobook is in mp3 format, so you can use it on any device, listen offline, anywhere you like. And there’s no subscription that locks you in.
+
+If I may, I’d like to leave this here, in case anyone’s searching for a similar solution: [read-to-me.com](http://read-to-me.com)",App
+1i5foll,Tried a few todo apps and here’s my tak. Feel free to add yours ,Mindless-Talk-1635,80,0.96,55,2025-01-20 07:45:26,https://www.reddit.com/r/ProductivityApps/comments/1i5foll/tried_a_few_todo_apps_and_heres_my_tak_feel_free/,https://www.reddit.com/r/ProductivityApps/comments/1i5foll/tried_a_few_todo_apps_and_heres_my_tak_feel_free/,True,"Here’s my take on a few todo apps I’ve tried so far—just sharing my experience in case it helps someone find the right fit!
+
+Todoist: This one’s super simple and great if you want to quickly jot something down, especially on mobile. It’s fast, clean, and gets the job done without any fuss.
+
+TickTick: A bit more customizable than Todoist. It’s got this cool habit tracker that I actually found pretty useful. If you like tweaking how your tasks look or setting up recurring stuff, it’s solid.
+
+Things 3: I don’t use this one anymore, but it seems to be a favorite among Apple users. It’s beautifully designed and feels really polished. The ‘Today’ and ‘Upcoming’ views are nice if you like planning things out visually. Heads up though—it’s a one-time purchase for each device, so it’s not cheap.
+
+Superlist: I gave this one a go, but it’s really designed for sharing tasks with others. Since I was using it for personal stuff, it didn’t stick for me. But if you’re managing shared todos with a team or group, it might be worth checking out.",App
+1bf7bny,What's your go-to productivity app for task management?,Short-Professor6056,80,1.0,131,2024-03-15 11:46:48,https://www.reddit.com/r/ProductivityApps/comments/1bf7bny/whats_your_goto_productivity_app_for_task/,https://www.reddit.com/r/ProductivityApps/comments/1bf7bny/whats_your_goto_productivity_app_for_task/,True,"I'm always on the hunt for cool apps and tools to level up my productivity so let me hear your faves. What apps do you use to stay on top of your to-do list, avoid distractions, or just get shit done?  
+
+
+Edit: Thanks a bunch guys!",Request
+1g1miuf,Effortlessly Create Engaging Captions with CrownedCaptions.io! ,CrownedCaptions,76,0.97,1,2024-10-12 04:29:17,https://www.reddit.com/r/ProductivityApps/comments/1g1miuf/effortlessly_create_engaging_captions_with/,https://www.reddit.com/r/ProductivityApps/comments/1g1miuf/effortlessly_create_engaging_captions_with/,True,"🎉 Hey Creators! 🎉
+
+Ever wanted to create video captions like your favorite influencers? Now you can, and in just a few clicks! With **Crowned Captions**, you can easily elevate your videos and keep your audience engaged.
+
+Right now, we're in BETA, and we want you to be part of it! Use code **BETA10** to snag 10% off your one-time payment—it's less than the cost of ordering a pizza! 🍕 
+
+Don’t miss out on this chance to streamline your captioning process and create stunning videos just like the pros. Join us today and start captivating your audience!
+
+",
+1fc3xb2,"I got fed up with bloated productivity apps, so I made my own. No paywalls, no tracking, no BS.",surtecha,74,0.96,50,2024-09-08 23:29:12,https://www.reddit.com/r/ProductivityApps/comments/1fc3xb2/i_got_fed_up_with_bloated_productivity_apps_so_i/,https://www.reddit.com/r/ProductivityApps/comments/1fc3xb2/i_got_fed_up_with_bloated_productivity_apps_so_i/,True,"Hey r/ProductivityApps ,
+
+Ever feel like most productivity apps are trying to do everything except, you know, help you be productive? Yeah, me too. So I did something about it.
+
+I built **karman**: a minimalist productivity app that doesn't suck. Here's the deal:
+
+* No ads screaming at you to upgrade
+* No creepy tracking of your data
+* No paywalls blocking actually useful features
+* No bloat slowing down your device
+
+Just pure, unadulterated productivity goodness.
+
+What's in the box?
+
+* Todo lists that don't need a PhD to use
+* Habit tracking that won't shame you into a subscription
+* Pomodoro timer that won't try to upsell you on ""premium"" tomatoes
+* All wrapped in a clean, minimalist design that won't make your eyes bleed
+
+Oh, and it's **open source**. Because why the hell not?
+
+I'm not here to get rich. I'm here because I was tired of productivity apps that seemed more interested in my wallet than my productivity.
+
+Give karman a shot. It's available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.surtecha.karman)
+
+Got ideas to make it even better? The code's all yours: [karman GitHub repo](https://github.com/surtecha/karman)
+
+If you want to chat, share ideas, or help shape karman's future, join our community on [Discord](https://discord.gg/CnT2FDB522)
+
+P.S. If you're into the tech stuff, karman is built with Flutter.",App
+1gyu1cl,Would this help you fight phone addiction?,Human_Ad_6317,77,0.96,43,2024-11-24 21:22:27,https://www.reddit.com/r/ProductivityApps/comments/1gyu1cl/would_this_help_you_fight_phone_addiction/,https://i.redd.it/eggi79llfv2e1.jpeg,False,,
+1gwahnr,I've made a free guide on how to learn with Anki !,vimfinn,69,0.96,16,2024-11-21 12:36:31,https://www.reddit.com/r/ProductivityApps/comments/1gwahnr/ive_made_a_free_guide_on_how_to_learn_with_anki/,https://i.redd.it/clsi5k1ye72e1.gif,False,,
+1cmb6m6,AI to chat with your PKM,juliarmg,67,1.0,6,2024-05-07 18:22:37,https://www.reddit.com/r/ProductivityApps/comments/1cmb6m6/ai_to_chat_with_your_pkm/,https://www.reddit.com/r/ProductivityApps/comments/1cmb6m6/ai_to_chat_with_your_pkm/,True,"Hey r/ProductivityApps 
+
+Long time lurker here. I've been dabbling in Personal Knowledge Management (PKM) over the last couple of years, but never found a solid system that actually worked for me. Tried out different apps like Obsidian, Notion, Roam etc.
+
+Logseq is my recent favourite.
+
+But now it seems my entire knowledge base over the last 2 years is spread across 4-5 apps.
+
+I spoke to a few friends about this and realised that this is a common problem. One friend said this happens to his PDF files and web URLs as well.
+
+I'm developer so the best way I could think of solving this problem is by building an app to solve it :)
+
+I've been working on an app that integrates with most PKM apps, syncs your files and documents, and creates a GPT style ""second brain"". The app is only for Mac users for now.
+
+I asked a friend to try out, he recorded a video for me, showed me how he is ""chatting"" with James Clear's book Atomic Habits. 
+
+Check this out -
+
+https://reddit.com/link/1cmb6m6/video/hnoxon0h30zc1/player
+
+Let me know what you think. It's very early days, I'm looking for feedback and feature ideas to build.
+
+The app is called Redbill (after a species of bird)
+
+If you have a Mac, you can even try it out for free from this link -
+
+- [Redbill on Mac app store](https://apps.apple.com/app/apple-store/id6474493353?pt=125153070&ct=reddit-1604&mt=8)
+
+And if you want the premium version, there's also a 30% discount for the first 2 months.
+
+Looking forward to you feedback and inputs.
+
+Thanks",App
+1cq6u8y,Best productivity and organizational apps for ADHD,BigBallsChad,68,0.99,113,2024-05-12 18:02:59,https://www.reddit.com/r/ProductivityApps/comments/1cq6u8y/best_productivity_and_organizational_apps_for_adhd/,https://www.reddit.com/r/ProductivityApps/comments/1cq6u8y/best_productivity_and_organizational_apps_for_adhd/,True,"I’ve been struggling to stay focused for long periods of time and feel extremely disorganized.
+
+Curious to know if there are apps that you feel really helped overcome similar issues, and if so I’d love to know what the magic sauce/killer feature was. Thanks!",Request
+1i1hbom,OpenAI Just Announced ChatGPT is Getting Tasks Feature,Lanverok,61,0.96,7,2025-01-15 03:13:42,https://www.reddit.com/r/ProductivityApps/comments/1i1hbom/openai_just_announced_chatgpt_is_getting_tasks/,https://i.redd.it/90avbuar41de1.jpeg,False,,
+1bs5nd5,What’s your favourite productivity app and why?,StrangeHovercraft363,62,0.98,45,2024-03-31 14:06:07,https://www.reddit.com/r/ProductivityApps/comments/1bs5nd5/whats_your_favourite_productivity_app_and_why/,https://www.reddit.com/r/ProductivityApps/comments/1bs5nd5/whats_your_favourite_productivity_app_and_why/,True,"Hi, I’m trying to choose a productivity app(todo, planner, notes). I would appreciate it if you shared your experience with them and what made you choose one over others.
+Thanks.",
+1hph3pz,Which productivity tools will you continue to use in 2025?,Jagger_C,56,1.0,95,2024-12-30 12:03:02,https://www.reddit.com/r/ProductivityApps/comments/1hph3pz/which_productivity_tools_will_you_continue_to_use/,https://www.reddit.com/r/ProductivityApps/comments/1hph3pz/which_productivity_tools_will_you_continue_to_use/,True,"What tools have you used to increase productivity, and how much time have they saved you?
+",
+1go0mvq,If you could only keep 3 productivity apps what would they be?,Fair-Bluebird-253,55,0.98,83,2024-11-10 18:56:40,https://www.reddit.com/r/ProductivityApps/comments/1go0mvq/if_you_could_only_keep_3_productivity_apps_what/,https://www.reddit.com/r/ProductivityApps/comments/1go0mvq/if_you_could_only_keep_3_productivity_apps_what/,True,,
+1e3vvbo,HelloHabit Widgets are now available! [Free Giveaway - 100 lifetime access codes],hellohabit,58,0.9,317,2024-07-15 19:45:53,https://www.reddit.com/r/ProductivityApps/comments/1e3vvbo/hellohabit_widgets_are_now_available_free/,https://v.redd.it/ftc1ggd0yocd1,False,,
+1dxkexk,I was tired of ancient document-based note taking so I built a completely local graph-based AI note-taker (completely free btw),SuperSaiyan1010,54,0.96,49,2024-07-07 21:55:03,https://www.reddit.com/r/ProductivityApps/comments/1dxkexk/i_was_tired_of_ancient_documentbased_note_taking/,https://v.redd.it/2u7j10pqh4bd1,False,,
+1i57dut,what app helps you stay focused?,Mindless-Talk-1635,53,0.95,36,2025-01-20 01:27:28,https://www.reddit.com/r/ProductivityApps/comments/1i57dut/what_app_helps_you_stay_focused/,https://www.reddit.com/r/ProductivityApps/comments/1i57dut/what_app_helps_you_stay_focused/,True,"I’m using Opal (screw blocking), Blitzit (desktop focus mode), Focus Tree (gamified focus), and Endel (focus music)
+What else do you recommend?",App
+1i3clh3,I am giving away lifetime licenses of my Workout Tracking and Gym Log app called Pumped.,No-Cut-2798,54,0.95,39,2025-01-17 14:53:48,https://www.reddit.com/r/ProductivityApps/comments/1i3clh3/i_am_giving_away_lifetime_licenses_of_my_workout/,https://www.reddit.com/r/ProductivityApps/comments/1i3clh3/i_am_giving_away_lifetime_licenses_of_my_workout/,True,"You guys enjoyed my Disciplined app giveaway, and a lot of you asked for Pumped codes, I have made a campaign just for you guys. 
+
+You can get the prime for free if you go to settings, tap app version three times and then enter the code ""STRONG"" in the field.
+
+You can get the app here:
+
+GooglePlay: [https://play.google.com/store/search?q=workout%20tracker%20pumped&c=apps](https://play.google.com/store/search?q=workout%20tracker%20pumped&c=apps)  
+AppStore: [https://apps.apple.com/search?term=workout+tracker+pumped](https://apps.apple.com/search?term=workout+tracker+pumped)",App
+1hhxcij,I built a note taking app,samu-codes,54,0.95,31,2024-12-19 22:26:25,https://www.reddit.com/r/ProductivityApps/comments/1hhxcij/i_built_a_note_taking_app/,https://www.reddit.com/r/ProductivityApps/comments/1hhxcij/i_built_a_note_taking_app/,True,"I would like to share with you a note taking app I’ve been working on for a while. It is called Snip and can be found here:
+
+[https://getsnip.io](https://getsnip.io/)
+
+The one feature that sets it apart from most other note taking apps is that it is designed to let users decide how to store notes.
+
+Currently, there are two ways of storing notes: you can either store your notes locally on disk, or you can sync with a GitHub repository.
+
+The plan is to expand the syncing options. For example, it would be possible to sync with a Dropbox account.
+
+Besides this, I took great care in completely decluttering the UI. You will see that, unlike other apps, it has a minimal amount of control elements. This is because a note taking app, at least from my point of view, should do mainly one thing: give the user an easy way to write textual notes.
+
+There are many plans for the future: 
+
+* make it available on Windows and Android
+* integrate task list / reminder / calendar functionality
+* integrate drawing / diagramming capabilities
+* make it possible to share notes and collaborate
+
+You don’t need to sign up. There’s no trial period or hidden costs. You don't even have to provide an email. You can download it right now and use it for free forever. 
+
+I would be extremely grateful if you gave it a try. Feedback is very welcome. Thank you!",
+1h1gmle,How I accidentally beat procrastination (finally!) - From random experiment to an app that transformed my life,MeIsSahej,53,0.9,36,2024-11-28 03:49:49,https://www.reddit.com/r/ProductivityApps/comments/1h1gmle/how_i_accidentally_beat_procrastination_finally/,https://www.reddit.com/r/ProductivityApps/comments/1h1gmle/how_i_accidentally_beat_procrastination_finally/,True,"For the longest time, I used to struggle a ton with procrastination. Every day felt like it just evaporated into thin air. I'd get to bed in the night and think ""what the hell did I even do today?"" It was soul-crushing. It felt like I was just existing, not really living or achieving anything meaningful.
+
+I tried everything you're ""supposed"" to do - time blocking (way too rigid for my liking), to-do lists (ended up with 50 competing priorities), you name it. Nothing stuck. I was still that same person watching life pass by while scrolling mindlessly through my phone.
+
+Then one day, I tried something different. I just opened up excel and started logging whatever I was doing throughout the day. Super simple stuff - just writing down when I switched tasks. Something weird happened: I actually had a productive day. Like, genuinely productive.
+
+When switching to a new task, I would be forced to make a conscious choice of what I’d be doing next rather than drifting from one task to another. Having to write down switching to “YouTube” for the 4th time today made me more conscious of my choices.
+
+I kept at it for a few days using Excel, but trying to edit spreadsheets on your phone is basically torture. I looked for apps that could do this but everything I found was either meant for freelancers tracking billable hours or looked like it was designed in 2010.
+
+So I did what any frustrated developer would do - I built my own app. Took me two months, but it worked great for me. I've been using it for over a year now, and my life has legitimately transformed. Got an unexpected promotion at work, started playing badminton again, actually reading books instead of just buying them, and most importantly, spending quality time with my family.
+
+Three months ago, I decided to rebuild it properly and share it with others (my original version was a bit meh as it was built just for myself). I've been using the new version for about a month, it is much better and some friends and early users seem to really dig it.
+
+If this resonates with anyone here, I'd love for you to [try it out](https://apps.apple.com/app/id6737429405). Maybe it'll help you like it helped me. If not, that's totally cool too - we all work differently! Just wanted to share my story in case it clicks for someone else struggling with the same stuff I did.
+
+[App Link](https://apps.apple.com/app/id6737429405)
+
+**TLDR**: Struggled with procrastination, tried tracking my time in Excel which surprisingly worked. Built an app to make it easier, transformed my life, and now sharing it with others who might benefit.",App
+1hmr1ci,How do you currently stay on top of things at work?,West_Tour8255,51,0.96,44,2024-12-26 21:19:40,https://www.reddit.com/r/ProductivityApps/comments/1hmr1ci/how_do_you_currently_stay_on_top_of_things_at_work/,https://www.reddit.com/r/ProductivityApps/comments/1hmr1ci/how_do_you_currently_stay_on_top_of_things_at_work/,True,"With all the different tools we need to keep up with like Slack, Emails, Meetings etc. do you find it hard to keep track of things? What's your current go-to method to track daily tasks? Do you find it painful?",
+1gbx2l6,"Help Me Find A Very Specific ""To Do"" App",EarlyAd9612,51,0.94,10,2024-10-25 21:03:26,https://www.reddit.com/r/ProductivityApps/comments/1gbx2l6/help_me_find_a_very_specific_to_do_app/,https://www.reddit.com/r/ProductivityApps/comments/1gbx2l6/help_me_find_a_very_specific_to_do_app/,True,"About 6 years ago I had the best priority list app ever. I cannot find it again. Even in my downloads. I am scatter brained for real, like harrrrddd.  
+I've googled every tag word I can think of. I can't remember the name, but it changed my life!
+
+Features:  
+\- re-orders your list based on importance (or whatever you want)  
+\- stupid simple interface and program  
+\- showing you two of everything on your list and you pick the one that you want to get done first, until finally after it gets you to compare everything on the list, it re-orders it to show you the new order of importance that you just chose.  
+  
+I remember a simple list, and then you press something like ""re-prioritize"" and it goes into a new interface with just two of everything on your list. The icon and name were simple. I THINK it has something to do with the name ""Prioritize"" but I could be wrong. It was so simple and beautiful, I want it back so badly.
+
+I would know it to see it, but I can't jog enough of my memory to help myself.",
+1ai5iji,Scannable Alternative?,Raul_Yorrone,51,0.98,35,2024-02-04 02:05:37,https://www.reddit.com/r/ProductivityApps/comments/1ai5iji/scannable_alternative/,https://www.reddit.com/r/ProductivityApps/comments/1ai5iji/scannable_alternative/,True,"I’m looking for something to replace Scannable. It has become a steaming pile of doo doo with ads for Evernote and very recently not free anymore apparently. 
+
+Looking for something that quickly scans receipts and documents into PDFs that I can choose where I save them or via what app I send them (as opposed to forcing me to upload to that company’s cloud). Also if it’s very easy to name that files that is a must too. 
+
+Great if it has OCR but can live without it as Scannable don’t have this. 
+
+Must be privacy respecting. 
+
+Thanks for any suggestions I am really disappointed Scannable went down the drain as I used it for a long time and it did everything I needed.
+
+UPDATE: In case it helps anyone else here, after trying a half dozen alternatives, I settled on Genius Scan. It does everything Scannable did and some more, is free and not spammy or scammy. Best of luck everyone, oh and one last point: FU Evernote!",
+1ffk64p,Productivity apps that you use!,sloth_bear_63,50,0.96,175,2024-09-13 08:02:23,https://www.reddit.com/r/ProductivityApps/comments/1ffk64p/productivity_apps_that_you_use/,https://www.reddit.com/r/ProductivityApps/comments/1ffk64p/productivity_apps_that_you_use/,True,Hey guys!I am a ux designer and am currently researching for the best productivity apps and their features that made them stand out in the ocean of applications. Please drop your fav app and the feature you would bet on! Thanking you in advance!!,Request
+1b3jmu7,Definitive Answer: Akiflow is the BEST todo list+ planner,jackmileswhite,49,0.95,82,2024-03-01 08:29:49,https://www.reddit.com/r/ProductivityApps/comments/1b3jmu7/definitive_answer_akiflow_is_the_best_todo_list/,https://www.reddit.com/r/ProductivityApps/comments/1b3jmu7/definitive_answer_akiflow_is_the_best_todo_list/,True,"Some of you may disagree with me, but after trialing all Todolist/Planner apps (I may be missing a few, but I do believe that I have tried every single one at this point) Akiflow reigns supreme. Customer support is incredibly responsive and supportive (they gave me a free month-long trial when I asked for an extension) and now with the iOS widgets (and thus desktop widgets as well) it has officially replaced Things 3 in my workflow, which I have begun to use more as a second brain that an actual todo list app. 
+
+The natural language processing in it is great, something that a surprising number of these apps lack, and the UI/UX is hands-down the greatest of all of them - so uncluttered and clean makes working with it so much easier. A quick-add shortcut allows you to add tasks and events from wherever you are on your computer, and the new mobile version syncs perfectly with it. 
+
+The only thing it lacks is AI, which, after trialing Motion and a few other AI-capable planners, seems to either take way too much time (looking at you, Motion) or just seem more like a gimmick to say ""it's AI-capable!"" when really, its just natural language processing, at best (Amie...).
+
+Anyway, just wanted to share this as I know a lot of people have been looking for the ""perfect"" todo list + planner app, and after looking far and wide, I've FINALLY settled on Akiflow.
+
+If you haven't tried it yet, you should.
+
+Also, feel free to ask me about my experience with any other similar app and I will give you an honest review.",Guide
+1gg69ou,Your New Favorite To-Do List App is Here!,Nyrroz,47,0.81,18,2024-10-31 09:48:27,https://www.reddit.com/r/ProductivityApps/comments/1gg69ou/your_new_favorite_todo_list_app_is_here/,https://www.reddit.com/r/ProductivityApps/comments/1gg69ou/your_new_favorite_todo_list_app_is_here/,True,"As a solo developer, I wanted to create a to-do list app that’s ridiculously simple and intuitive. I was tired of all the clutter in other apps and wanted something that really lets you focus on what you need to do.
+
+I wanted to make it really just as simple as taking a piece of paper and writing on it what you have to buy, or do or really whatever list you have.
+
+I built [BlitzCheck](https://apps.apple.com/fr/app/blitzcheck/id6737436335) with a few key features in mind:
+
+* **Simplicity:** I aimed for a clean and straightforward design that helps you organize your day without any unnecessary distractions. It's all about getting straight to the point!
+* **Full Color Customization:** Personalize the app with custom colors or choose from predefined profiles that match your style. You can change the color of any element.
+* **Drag and Move:** You can easily rearrange tasks with a simple drag-and-drop feature. It makes it super quick to adjust your priorities whenever you need to.
+* **Quick Task Management:** Adding and managing tasks is lightning-fast. My goal was to keep it efficient so you can get back to what really matters in your life without any fuss.
+
+# 🎃 Halloween Special!
+
+To celebrate the launch, [BlitzCheck](https://apps.apple.com/fr/app/blitzcheck/id6737436335) is **FREE** for Halloween! It’ll be free (to keep forever) for a week starting today, October 31st. After that, it’ll be available for a one time charge of less than **€1 or $1**—a small price for a tool that aims to make your life a bit easier.
+
+Thanks so much for taking the time to check it out. Every single [download](https://apps.apple.com/fr/app/blitzcheck/id6737436335) or review genuinely means the world to me and helps me improve the app. I’d love to hear what you think, and I’m here for any advice or ideas you might have. Happy task managing!
+
+\- [Check out the App here](https://apps.apple.com/fr/app/blitzcheck/id6737436335)
+
+\- [Learn more here](https://blitzcheck.app/)
+
+*Note: BlitzCheck is currently only available on iOS & iPadOS.*
+
+https://i.redd.it/h4p8yoc9t0yd1.gif
+
+  
+",App
+1g7xdzf,Which productivity app do you use ?  I'm building one,Mans__js,45,0.91,54,2024-10-20 17:47:38,https://www.reddit.com/r/ProductivityApps/comments/1g7xdzf/which_productivity_app_do_you_use_im_building_one/,https://i.redd.it/q2a7w5vblwvd1.png,False,,
+1buo9qv,Free ChatGPT Prompt Pack for Productivity,Illustrious-King8421,48,0.94,0,2024-04-03 14:57:34,https://www.reddit.com/r/ProductivityApps/comments/1buo9qv/free_chatgpt_prompt_pack_for_productivity/,https://www.reddit.com/r/ProductivityApps/comments/1buo9qv/free_chatgpt_prompt_pack_for_productivity/,True,"Hi all.
+
+I've assembled a ChatGPT Prompt Pack for Productivity.
+
+Over 1,000+ people who want to be productive already got it and found it useful so far.
+
+Here it is: [https://www.godofprompt.ai/free-productivity-prompts](https://www.godofprompt.ai/free-productivity-prompts)
+
+I hope you find it useful.
+
+Let me also know what tasks related to productivity you would like to solve with AI, it will help me know how to update the prompt pack to make it even more relevant.
+
+Enjoy!",Guide
+1hzx58q,"I’ve been searching for the perfect app for too long, and I’m exhausted.
+
+",ser1s4e,47,0.93,89,2025-01-13 02:43:33,https://www.reddit.com/r/ProductivityApps/comments/1hzx58q/ive_been_searching_for_the_perfect_app_for_too/,https://www.reddit.com/r/ProductivityApps/comments/1hzx58q/ive_been_searching_for_the_perfect_app_for_too/,True,"I’ve been passionate about note-taking for years, and due to my profession, I absolutely need to keep organized notes. Let me share my dilemma with you, and perhaps we can find a solution together!
+
+I’ve tried:
+
+Obsidian: Too clunky, and the interface is terrible.
+Bear: No Windows support.
+Apple Notes: Takes forever to log in on Windows.
+Upnote: Feels insecure, and I can’t export notes in bulk.
+Google Keep: No export option, and I’m tied to their ecosystem.
+Logseq: Conceptually doesn’t make sense to me.
+So, what do you think? Is there a simple, clean app that allows exporting notes in markdown and integrates seamlessly with both Windows and Apple ecosystems? Hopefully, there’s something I haven’t seen yet.",
+1hqgxq8,Amateurs!,MohSilas,44,0.94,6,2024-12-31 20:56:44,https://www.reddit.com/r/ProductivityApps/comments/1hqgxq8/amateurs/,https://i.redd.it/cdpvkjkqc7ae1.jpeg,False,,
+1hp1caz,"Ai-Powered App to Automatically Rename Files & Documents (""untitled_scan_123.pdf"" )",urosino,46,0.97,24,2024-12-29 23:17:49,https://www.reddit.com/r/ProductivityApps/comments/1hp1caz/aipowered_app_to_automatically_rename_files/,https://www.reddit.com/r/ProductivityApps/comments/1hp1caz/aipowered_app_to_automatically_rename_files/,True,"Ever opened a folder and *died inside* seeing:
+
+* ""Document\_New(7).pdf""
+* ""Scan\_20240123.pdf""
+* ""FINAL\_FINAL\_v4\_really\_final.docx""?
+
+That's why I built [Renamer.ai](http://Renamer.ai) \- it understands your documents and names them properly. Think ""Q4\_CompanyName\_Financial\_Report\_2024.pdf"" instead of ""doc458.pdf"".
+
+It's perfect for:
+
+* Business documents & invoices
+* Scanned paperwork
+* Meeting notes & reports
+* Contracts & legal docs
+* Note: While it can handle images, it's specifically optimized for documents
+
+The best part? It runs on your computer. Now available for Mac & Windows.
+
+https://preview.redd.it/bdkfftm0ry9e1.png?width=932&format=png&auto=webp&s=a485af3c436aa2e6054235ef82430086ce6cc35b
+
+Upcoming features in v4 (Jan 2025):
+
+1. custom naming templates
+2. improved auto-rename
+
+Check it at [Renamer.ai](https://renamer.ai/) (Web, Windows, MacOS fully supported)
+
+**Need your help!**  
+I want to make this actually useful for real people. What's your biggest file naming headache? What features would you need?
+
+DM me for free credits if you want to try it out - especially interested in hearing what sucks and needs fixing.",
+1fpcdav,I’ve tried so many productivity apps over the years...,Particular_Baker_501,44,1.0,86,2024-09-26 00:30:59,https://www.reddit.com/r/ProductivityApps/comments/1fpcdav/ive_tried_so_many_productivity_apps_over_the_years/,https://www.reddit.com/r/ProductivityApps/comments/1fpcdav/ive_tried_so_many_productivity_apps_over_the_years/,True,"I’ve tried so many productivity apps over the years—some of them work for a while, but then I either stop using them or get overwhelmed by the features. It feels like finding the right app is a balance between something that helps me stay organized and something that doesn’t make me spend more time managing the app than actually doing the tasks.
+
+Recently, I’ve started looking for apps that are more about simplicity and flexibility rather than loading up on features I never touch. I’m curious—what apps or tools do you all use, and why do you like them? Have you found anything that really helped you stay consistent with your goals, without becoming overwhelming?
+
+Would love to hear your experiences and recommendations. Maybe I’ll find one that finally sticks!",
+1g5503x,OneHabit - Habit Building Meets Social Accountability,vstacker,42,0.96,9,2024-10-16 22:59:03,https://www.reddit.com/r/ProductivityApps/comments/1g5503x/onehabit_habit_building_meets_social/,https://i.redd.it/aqdw8ui8l5vd1.png,False,,App
+1hycqvp,I want to find this app,BlueeWaater,41,1.0,8,2025-01-11 01:02:28,https://www.reddit.com/r/ProductivityApps/comments/1hycqvp/i_want_to_find_this_app/,https://www.reddit.com/r/ProductivityApps/comments/1hycqvp/i_want_to_find_this_app/,True,"So, it's this cool screen recorder which zooms and adds the camera to a corner, have seen it in cool tech demos but don't know the name. 
+
+I've seen many of the vids in macos.",App
+1h2mqjr,After getting frustrated with other apps. I built one myself.,raunakhajela,38,0.93,38,2024-11-29 19:48:10,https://www.reddit.com/r/ProductivityApps/comments/1h2mqjr/after_getting_frustrated_with_other_apps_i_built/,https://www.reddit.com/r/ProductivityApps/comments/1h2mqjr/after_getting_frustrated_with_other_apps_i_built/,True,"I used to jump from one hack to the next, convinced there was a secret. For years, I thought I just lacked willpower. I’d set ambitious goals, dive into new ideas, and then… nothing.
+
+It wasn’t the tools that were wrong. It wasn’t even the ideas. It was me.
+
+I tried every productivity trick in the book.
+
+“Focus mode,” “Pomodoro,” “deep work.” You name it.
+
+But the problem wasn’t the approach. It was the constant distractions I couldn’t shake. One minute, I’d be buzzing with inspiration. The next, I was down a rabbit hole or lost in notifications.
+
+Every app promised the world, but left me back where I started. With a mountain of distractions and no progress.
+
+The problem isn’t the tools. It’s how we overcomplicate productivity. I spent so much time organizing and planning, but never got anything done.
+
+What I needed was a tool that just helped me focus. No fuss. I don't want the app that is replacing email, slack and dropbox for me. I don't want another Notion replacement. I don't want app with lots of views to organise tasks.
+
+That’s when I built [Blitzit](https://blitzit.app/?via=raunak).
+
+A simple tool to block out the noise and force myself to focus.
+
+[Blitzit](https://blitzit.app/?via=raunak) helped me cut the noise, find my flow, and stay on track.
+
+It’s not about getting rid of distractions. It’s about working through them.
+
+Here’s what I learned:
+
+* Focus isn’t about working harder. It’s about keeping it simple.
+* Set short goals and just start.
+* Build momentum one step at a time.
+
+I’ve been using it for months now, and my life has changed. I’m hitting goals, spending more time with loved ones, and finally feeling in control.",
+1g9i0q6,Making Custom Productivity Tools,L8Figure,38,0.91,5,2024-10-22 18:52:49,https://www.reddit.com/r/ProductivityApps/comments/1g9i0q6/making_custom_productivity_tools/,https://www.reddit.com/r/ProductivityApps/comments/1g9i0q6/making_custom_productivity_tools/,True,"Hey all, I have been thinking about starting a freelance gig for creating completely-custom from-scratch productivity tools for those who are interested.
+
+The only way to make this affordable while still being worth the time is through this model:
+
+$50/month (payment starts before development starts), includes:
+
+* Web-Based (Supports one screen)
+* Multi-Page Design
+* Data Locally Stored
+* Up to 20 Features (A feature's definition is loose and is based on difficulty/time)
+* Unlimited Bug Fixes
+* 2-week delivery
+* Accessible through a link
+
+$100/month (payment starts before development starts), includes:
+
+* Web-Based (Supports all screens)
+* Multi-Page Design
+* Cloud and Local Storage (Sync).
+* Up to 40 Features (A feature's definition is loose and is based on difficulty/time)
+* Unlimited Bug Fixes
+* 1-week delivery
+* Accessible through a link
+
+Then once the development period ends, there will be an easy-to-use system for requesting more features. Each feature will cost $10 extra.
+
+Is this worth it for the customer?
+
+Edit:
+
+I am getting lots of upvotes, but not many answers. Would appreciate it if those interested would just DM me here on Reddit.",App
+1b7j1di,HelloHabit - the all in one platform to track your life,hellohabit,37,0.95,55,2024-03-06 04:12:05,https://www.reddit.com/r/ProductivityApps/comments/1b7j1di/hellohabit_the_all_in_one_platform_to_track_your/,https://i.redd.it/lbz1bxxxflmc1.png,False,,
+1fh6gvn,App with gcal and projects? ,Negative_Basis8682,36,0.95,29,2024-09-15 12:18:32,https://www.reddit.com/r/ProductivityApps/comments/1fh6gvn/app_with_gcal_and_projects/,https://i.redd.it/t3c7owuq6xod1.png,False,,App
+1bk4q17,"I tested 40+ YouTube video summarizers that all offer something unique. After a week of testing, here are the top 10 picks.",paulrchds6,39,1.0,13,2024-03-21 17:21:56,https://www.reddit.com/r/ProductivityApps/comments/1bk4q17/i_tested_40_youtube_video_summarizers_that_all/,https://www.reddit.com/r/ProductivityApps/comments/1bk4q17/i_tested_40_youtube_video_summarizers_that_all/,True,"1. [Recall](https://www.getrecall.ai/?t=Prs) stands out as the best overall, offering comprehensive summarization for various content types and a personal knowledge base for saved summaries. Summaries are created really fast and are accurate (no hallucinations).
+2. [Glasp](https://glasp.co/youtube-summary) is great for short videos, providing free summarization with key point customization.
+3. [NoteGPT](https://notegpt.io/youtube-video-summarizer) excels in note-taking from videos, though its free plan is somewhat limited.
+4. [YoutubeDigest](https://www.youtubedigest.app/) offers translation features and multiple format exports (PDF and DOCX).
+5. [ChatGPT for YouTube](https://chatgpt4youtube.com/) specializes in creating very short highlights.
+6. [HARPA AI Chrome Extension](https://harpa.ai/) is a versatile summarizer with AI assistant features for detailed summaries. You can also get a chat interface with each summary.
+7. [YouTube Summarizer](https://youtubesummarizer.com/) generates executive summaries with an adjustable length slider.
+8. [https://www.summarize.tech/](https://summarize.tech) is ideal for long videos, offering a straightforward, no-installation-required service.
+9. [Jasper](https://www.jasper.ai/tools/youtube-video-summarizer) is a multipurpose tool that can do a lot include Video summaries. Its pricy though.
+10. [Eightify](https://eightify.app/) summarizes in over 40 languages, focusing on creating summaries with 8 key takeaways.",
+1hknq4t,I Built a Collection of Alternatives to Popular Software and Apps - Submit yours!,QuentinVcr,35,0.93,14,2024-12-23 18:57:21,https://www.reddit.com/r/ProductivityApps/comments/1hknq4t/i_built_a_collection_of_alternatives_to_popular/,https://www.reddit.com/r/ProductivityApps/comments/1hknq4t/i_built_a_collection_of_alternatives_to_popular/,True,"Hi, Quentin here 👋
+
+I've created a list of ""Software as a Service"" applications:
+
+Feel free to submit your own (it's free) or share some feedback.
+
+👉 [https://youmightnotneed.co](https://youmightnotneed.co/)
+
+**Some backstory:**
+
+I was collecting some tools for quite some time now for my own use. Mostly to take some inspiration and do some competitor research for my other products.
+
+1 month ago, I though it would be fun to build this into a directory website for anyone to use and contribute to.
+
+After 2 weeks of building, YouMightNotNeed was born. It's a community driven list of alternatives to popular software and applications.
+
+We have around 50 tools in the collection and the site collected **750 unique visitors** in a month.
+
+Enjoy and thank you for your support!",App
+1gesjlv,Productivity App That Actually Works for ADHD? ,South-Try-6438,35,1.0,78,2024-10-29 17:12:19,https://www.reddit.com/r/ProductivityApps/comments/1gesjlv/productivity_app_that_actually_works_for_adhd/,https://www.reddit.com/r/ProductivityApps/comments/1gesjlv/productivity_app_that_actually_works_for_adhd/,True,"Hey everyone! 👋
+
+I’ve tried a bunch of productivity apps and tools (to-do list, calendar, timer, etc), hoping they’d help with procrastination and staying organized, but honestly, none of them seem to *stick* for long. Either they’re too complicated, don’t fit my way of working, or just don’t hold my attention consistently. Anyone else struggle with this?
+
+It got me wondering: **If we could design our own dream tool to actually help with ADHD challenges, what would it need to have?** Whether it’s reminders that *really* work, ways to make tasks feel less overwhelming, or something totally different, what do you think would make a difference?
+
+I’d love to hear your ideas! Maybe together, we can brainstorm what would actually make life a little easier for all of us dealing with ADHD.",
+1hr6o04,best organization/calendar app?,stardew_13,36,0.99,46,2025-01-01 22:15:45,https://www.reddit.com/r/ProductivityApps/comments/1hr6o04/best_organizationcalendar_app/,https://www.reddit.com/r/ProductivityApps/comments/1hr6o04/best_organizationcalendar_app/,True,hey! i’m in college and im trying to find a good organizational / calendar app to keep my life on track LOL will take any and all suggestions <3,App
+1gyvf1w,Help me find a good task management app :),ijustwannakms,34,0.97,59,2024-11-24 22:20:26,https://www.reddit.com/r/ProductivityApps/comments/1gyvf1w/help_me_find_a_good_task_management_app/,https://www.reddit.com/r/ProductivityApps/comments/1gyvf1w/help_me_find_a_good_task_management_app/,True,"So I already use google calendar, but I need an organized place for my tasks.
+
+Features I would like:
+
+\- the option to set a task as ongoing, so I know where my progress is at.
+
+\- the option to give details for a task so I can put important info in the description to use later.
+
+\- reminders.
+
+Also dividing into categories would be nice.
+
+I'm currently using google keep and google taskboard and can't really decide which one I prefer but I really need an upgrade and one that will keep me focused.
+
+(Bonus if it's compatible with Google calendar. Also I have an android phone if it matters, and a regular PC)",
+1gcrbfu,What apps have you discovered in this subreddit that you’ve found useful?,demind-inc,32,0.91,27,2024-10-26 23:47:34,https://www.reddit.com/r/ProductivityApps/comments/1gcrbfu/what_apps_have_you_discovered_in_this_subreddit/,https://www.reddit.com/r/ProductivityApps/comments/1gcrbfu/what_apps_have_you_discovered_in_this_subreddit/,True,"Hi there! 👋
+
+I’m the founder of Lifestack, a calendar app focused on helping people plan around their energy levels.
+
+I’ve been a part of this subreddit for a while now, and even though I’m working on my own productivity app, I always enjoy discovering new tools others have created and trying them out myself.
+
+Are there any productivity apps you’ve found especially useful?",
+1eys2l5,What's wrong with Productivity Apps? (RANT),Substantial-Two-601,36,0.91,68,2024-08-23 00:51:51,https://www.reddit.com/r/ProductivityApps/comments/1eys2l5/whats_wrong_with_productivity_apps_rant/,https://www.reddit.com/r/ProductivityApps/comments/1eys2l5/whats_wrong_with_productivity_apps_rant/,True,"The fundamental problem with most productivity apps, trackers, and to-do list software is that they don't address the psychology behind productivity. Human brains are complex and unique—no single app can decode that. You can generalize certain aspects, but every mind and circumstance is different. This makes it nearly impossible to create an app that works universally. Apps like Ticktick and Todoist succeed because they don't claim to fix things like ADHD or procrastination. They are simply tools, offering features that people can use as they see fit, without promising to solve deeper issues. More technical apps like Notion or Obsidian come with steep learning curves, but people still use them in their own way. If they work for you, that's great, but if you're constantly searching for new tools, then maybe they aren't truly solving your problems.
+
+An ideal productivity app should be simple, with a top-notch user interface. A key feature should be speech-to-text. Imagine being able to speak a paragraph about what you want to accomplish, and the app, using AI and natural language processing, organizes your tasks for the day and schedules them on your calendar. This eliminates the tedious process of writing down tasks every day, which is often the hardest part. We already know what we need to do—it's the act of putting it into a system that feels overwhelming. If that process becomes easier, the app becomes more effective.
+
+The system should also account for reality. You can't write tasks for 90 hours when you only have 24 hours in a day. Built-in habits like sleeping or going to the gym should be blocked out automatically, and the app should allocate the remaining time for tasks, factoring in breaks. Though it's challenging to implement, it's not impossible. The app should evolve to meet your specific needs, especially with the AI capabilities we have today. At the end of the day, we don't need more apps cluttering our lives.
+
+Instead of trying every new app, pick one, decide in 10 minutes, and stick with it for atleast a week. Simplicity breeds consistency. Also, app developers need to be mindful of pricing. Subscription costs should be low—volume is what matters. If you charge $100 and get 10 users, that's not as impactful as charging $10 and getting 100 users. Users are your first marketers; if they’re happy, they’ll do your promotion for you.",
+1d4jg9m,What AI tools do you use/recommend?,RoutineCrew7871,36,0.96,105,2024-05-31 06:34:11,https://www.reddit.com/r/ProductivityApps/comments/1d4jg9m/what_ai_tools_do_you_userecommend/,https://www.reddit.com/r/ProductivityApps/comments/1d4jg9m/what_ai_tools_do_you_userecommend/,True,"I've been exploring different AI tools to help boost my productivity and streamline my workflow. I'm curious to know which AI tools you all are using and would recommend. Whether it's for project management, writing assistance, data analysis, or any other purpose, I'd love to hear your suggestions and experiences.
+
+Here are a few I've tried so far:
+
+ChatGPT: Great for brainstorming and getting quick answers to questions.
+
+Notion AI: Helps with organizing notes and tasks.
+
+Grammarly: Excellent for improving my writing and catching grammatical errors.",
+1by82q5,Focumon: a gamified time tracker and task manager inspired to a multi-player Pokémon game,perfectlyimperfect-8,36,0.96,21,2024-04-07 21:37:20,https://www.reddit.com/r/ProductivityApps/comments/1by82q5/focumon_a_gamified_time_tracker_and_task_manager/,https://www.reddit.com/r/ProductivityApps/comments/1by82q5/focumon_a_gamified_time_tracker_and_task_manager/,True," Disclaimer: This is not a self-promo post, just an appreciation toward a cool new project that I think deserves so much more attention. I'm sure many people will love this as much as I do.  
+[www.focumon.com](https://www.focumon.com/) is a web app that works as a perfect companion when you need to boost your motivation in completing your daily tasks. What's even better about this is that it's multi-player (if you've used Habitica or Forest you'll probably be familiar with stuff like that): you can focus together with other people in real-time and doing that you can collect Focumon and objects to evolve them.  
+If you'd like to give it a try, I'd appreciate it if you insert my user name in the invitation page (you can find it in the community section): **@ Wabi\_Sabi** (without space after the at sign): both you and I will receive gems and other super rare object to evolve our Focumon ",App
+1hwvgh5,What apps work best for people with ADHD?,OnTheDecks,32,0.98,79,2025-01-09 02:57:35,https://www.reddit.com/r/ProductivityApps/comments/1hwvgh5/what_apps_work_best_for_people_with_adhd/,https://www.reddit.com/r/ProductivityApps/comments/1hwvgh5/what_apps_work_best_for_people_with_adhd/,True,"I need a new way to stay productive at work so that I don’t miss deadlines, forget tasks, etc. I have adhd and the status quo isn’t working for me. 
+
+This is one of my big goals for 2025 and I’m hoping I can find answers here on Reddit. Thank you! And be kind. ",
+1hv5anl,Best Note Apps?,subdivisions1985,33,1.0,65,2025-01-06 23:31:46,https://www.reddit.com/r/ProductivityApps/comments/1hv5anl/best_note_apps/,https://www.reddit.com/r/ProductivityApps/comments/1hv5anl/best_note_apps/,True,"What are the best note-taking apps available today, particularly for productivity and organization? I’m especially interested in your thoughts on Apple Notes, Agenda, and Microsoft OneNote. How do they compare in terms of features, ease of use, and integration with other tools? Which would you recommend for someone who needs an app for personal, professional, and study-related purposes?",
+1e2eigz,What note taking app do you love? ,Fair-Bluebird-253,35,1.0,81,2024-07-13 22:01:04,https://www.reddit.com/r/ProductivityApps/comments/1e2eigz/what_note_taking_app_do_you_love/,https://www.reddit.com/r/ProductivityApps/comments/1e2eigz/what_note_taking_app_do_you_love/,True,Why do you love it? What makes it great?,
+1gowkka,"I picked a system and stuck with it, it's working",Interesting-Head-841,31,1.0,9,2024-11-11 22:12:11,https://www.reddit.com/r/ProductivityApps/comments/1gowkka/i_picked_a_system_and_stuck_with_it_its_working/,https://www.reddit.com/r/ProductivityApps/comments/1gowkka/i_picked_a_system_and_stuck_with_it_its_working/,True,"I'm not on this sub or r/productivity so much anymore - it gets overwhelming - but I figured I'd share a progress update. I bought Omnifocus 4 earlier this year in order to do a brain dump of all these unrelated tasks and 'get-to-it-later' items I had in my life. So in April, May, I just wrote EVERYTHING I could think of that I had going on: Tasks, upcoming classes, my car's inspection sticker, upcoming jury duty, selling things on FB marketplace, familial obligations, etc. basically everything besides work. I tried to tag it best I could, and ID due dates etc. There are many apps that can help, and Omnifocus is one of like 1000. But it's the one I chose, so I'm mentioning it.
+
+The best analogy I can give: Sometimes the deli ticket system is enough.. And you dont' have to hang on to the ticket when you're done. ""Order Up"" or whatever.
+
+Technically, I could have done this in logseq, or Microsoft excel, or apple notes, but something super cool happened with my exercise in Omnifocus - it helped. I got to be able to anticipate things a little better, see around the corner, so to speak. I cleared a ton of stuff of my plate.I also got better at classifying projects, estimating deadlines. The app itself has some nice summaries which helped, and that reinforced how I classified things (projects, tags).
+
+The other thing I did, was commit. I had done enough reading, enough research, enough 'optimization.' and realized all that was kind of fluff and didn't help the goal. My goal was to simplify my life, and reading that next extra source, or website on how to perfect my system, was EXTRA STUFF, like the opposite of simplifying haha.
+
+For some 'proof' of my productivity, since April, I cleaned up over 50k emails, deleted 96 online accounts or log-ins (piled up since 2006), deleted two duplicate gmail accounts, found another gmail account I hadn't seen in a very long time, deleted several icloud accounts that I created and forgot about when I bought new iPhones, paid off 3 credit cards, closed some health-related accounts and deleted data there.
+
+A couple other things: this spring, I got around to freezing my credit, setting up alerts and reviewing my credit reports for errors - and this came in handy this fall when someone tried to open some credit cards in my name. I also closed several very old bank accounts and consolidated that whole are of my life, too.
+
+Lastly, I got organized with all my paper filing, and digitized it all - except for the health records. I was able to shred or toss probably 2-3 feet of paper stacked up. So I got all my loan agreements, payoff confirmations, various old credit reports, old paystubs, just like ... paper work... all of it organized, digitized, and if I could, shredded.
+
+There's a bunch of other progress I'm not mentioning, and I was kind of on a warpath once I found something that worked, but I'll end with this. In Jan-Mar of this year, I was struggling to manage all these ideas in my head, which were related to things I wanted to organize, clean up, do, or protect. It was too much. So I used an app to write down all the things I 'had to do' and started prioritizing and tackling small projects.
+
+Life is a lot easier today with those mini projects behind me. It really helped writing things down. And once I tacked one thing, and it was in the rear view, it made the next task that much easier. So I kept doing that, and kept working in the app to add, tag, and cross-off.
+
+Lastly - I just wanted to share that a commitment to a certain process helped me significantly improve my quality of life. I'm not a guru, I didn't pick a method, and this isn't a perfect process, but my life is actually organized now and it makes 2025 much more fun to think about, now that I know what's ahead of me.",
+1bknmey,Cool apps to try out?,jackmileswhite,31,1.0,80,2024-03-22 07:06:25,https://www.reddit.com/r/ProductivityApps/comments/1bknmey/cool_apps_to_try_out/,https://www.reddit.com/r/ProductivityApps/comments/1bknmey/cool_apps_to_try_out/,True,"Super bored and looking for new apps to try out. Maybe you built one of your own, maybe you have heard of something lesser known that I've never heard of before.
+
+Given this subreddit, let's keep it focused on productivity apps. 
+
+Anyway, would love to try anything and everything. I'll happily provide reviews as well if you'd like.",
+1i4qnrs,Suggestions for alternative apps to use,beaniess_,30,1.0,32,2025-01-19 10:18:47,https://www.reddit.com/r/ProductivityApps/comments/1i4qnrs/suggestions_for_alternative_apps_to_use/,https://www.reddit.com/gallery/1i4qnrs,False,,
+1hwk8lf,Pomodoro method destroyed my productivity,Sea-Patience-8628,29,0.85,34,2025-01-08 18:58:32,https://www.reddit.com/r/ProductivityApps/comments/1hwk8lf/pomodoro_method_destroyed_my_productivity/,https://www.reddit.com/r/ProductivityApps/comments/1hwk8lf/pomodoro_method_destroyed_my_productivity/,True,"here's the truth: the whole ""25 minutes on, 5 minutes off"" thing is literally the most unnatural way to work, and i'm sick of people acting like it's some magic formula for getting things done. your brain doesn't come with a built-in timer that magically switches between focus and rest every 25 minutes - that's not how natural flow works.
+
+i tried this overhyped method for three months straight, and you know what happened? i ended up breaking my focus every single time i got into a good workflow just because some timer told me to. it's like being forced to take a nap when you're not tired, or eating when you're not hungry - it makes zero sense.
+
+the worst part is how productivity influencers push this method like it's one-size-fits-all. they'll tell you ""oh, you're just not doing it right"" when it doesn't work for you, as if everyone's brain operates on the exact same schedule. some tasks need two straight hours of deep focus, while others might only need 15 minutes - trying to force everything into these rigid 25-minute boxes is like trying to fit a square peg into a round hole.
+
+look, here's what nobody tells you: the pomodoro method was created in the 80s when we didn't have nearly as many distractions as we do now. starting and stopping constantly in today's world is like hitting your brain's reset button over and over - it's exhausting and counterproductive. the method actually trains your brain to have a shorter attention span because you're constantly watching the clock, waiting for that break instead of naturally flowing through your work.
+
+if you really want to be productive, listen to your body's natural rhythms instead of some arbitrary timer that doesn't care if you're in the middle of solving a complex problem or finally hitting your stride. productivity isn't about following someone else's rules - it's about finding what actually works for you, even if that means working for three hours straight or taking a break after 10 minutes.",
+1h0d208,"Looking for a To-Do List App That Prompts ""What's Next?""",lukaslach,30,0.92,37,2024-11-26 19:54:54,https://www.reddit.com/r/ProductivityApps/comments/1h0d208/looking_for_a_todo_list_app_that_prompts_whats/,https://www.reddit.com/r/ProductivityApps/comments/1h0d208/looking_for_a_todo_list_app_that_prompts_whats/,True,"Like many people, I rely on to-do lists to stay organized, and I currently use Todoist. However, after working with a CRM at my company, I've realized that regular to-do lists might not be enough. In the CRM, whenever I complete a task, it immediately prompts me to plan the next step.
+
+This approach has been a game-changer for productivity—it keeps projects moving forward, and I never lose track of what comes next.
+
+Now, I'm looking for a to-do list app with a similar feature: one that asks, ""What needs to happen next?"" after completing a task. Does anyone know of an app like this? I'd love to hear your recommendations!",
+1b1mvzh,Alternative to Motion?,Narrow_Distance8190,29,0.95,65,2024-02-28 02:30:49,https://www.reddit.com/r/ProductivityApps/comments/1b1mvzh/alternative_to_motion/,https://www.reddit.com/r/ProductivityApps/comments/1b1mvzh/alternative_to_motion/,True,"I was sucked in by the instagram ads...I gave it a try for about 1 month, but I just don't love it. I don't like the UI. It doesn't 'spark joy' for me to use it. I like the functions of Motion, but I just hate the way it looks. I like that I can have it on desktop, mobile app and browser.  
+I want an app that looks nice but also does this automatic scheduling and moving around for me. Like I want to be excited to organise and view my calendar and make it look great. 
+
+Trello, for example, I think is a good example of an app that has much better features in terms of personalisation and making things look 'nice' but it doesn't really have the features I'm looking for. ",App
+1i17run,Considering to switch from Todoist to another time/task management tool,GDbuildsGD,28,0.98,44,2025-01-14 20:23:13,https://www.reddit.com/r/ProductivityApps/comments/1i17run/considering_to_switch_from_todoist_to_another/,https://www.reddit.com/r/ProductivityApps/comments/1i17run/considering_to_switch_from_todoist_to_another/,True,"Hey all,
+
+Currently using Todoist, kinda happy, kinda unhappy. Its lacking certain features definitely hurts my productivity (especially notes), so I am looking for a better alternative.
+
+What tools do you use for time and task management? What are the top 3 things you like and hate about them?
+
+Thanks for helping a fellow productivity bud in advance \^\_\^",
+1fw43zf,"I'm deeply overwhelmed right now, and I'm looking for something that will just tell me what to do next.",BobbyTables829,30,1.0,22,2024-10-04 22:30:04,https://www.reddit.com/r/ProductivityApps/comments/1fw43zf/im_deeply_overwhelmed_right_now_and_im_looking/,https://www.reddit.com/r/ProductivityApps/comments/1fw43zf/im_deeply_overwhelmed_right_now_and_im_looking/,True,"I'm only bringing this up because its relevant, but I have autism/adhd and it really makes productivity hard for different reasons than others.  I really have two problems.  The first is I can remember almost everything in my head, but I won't remember at the right time or order/priority.  The second is since I can remember most everything, my to do list becomes huge and get overwhelmed at the idea I have fifty things to do the next day (even if some of them are not necessary or super-easy).  What I really need more than a list is something that will tell me what to do next (I can assign priorities and all that if it will help me).
+
+I just need something simple and preferrably open-source (I really want to be able to store my data using my own methods and not on their servers).  If it works with my voice to create tasks, that would be great also (like some sort of NLP), but mostly the ability to just have it help me with this ""what next"" question I don't know what to do with.
+
+Thanks for any help with this.",Request
+1cv2w44,"Introducing Quantum: a keyboard-first, one-time license productivity app.",Particular-Strength9,30,0.88,22,2024-05-18 23:18:49,https://www.reddit.com/r/ProductivityApps/comments/1cv2w44/introducing_quantum_a_keyboardfirst_onetime/,https://www.reddit.com/r/ProductivityApps/comments/1cv2w44/introducing_quantum_a_keyboardfirst_onetime/,True,"Hey everyone!
+
+We're delighted to showcase Quantum: a keyboard first, one-time license productivity app. We were sick of subscription fees so we made this. It's deliberately designed to be minimalistic, fast and bloat-free:
+
+[https://getquantumapp.com/](https://getquantumapp.com/)
+
+We recognise that modern apps have become cash cows with bloated interfaces that endlessly suck money away from your wallet. It's time to put some of that power back in your hands.
+
+**Key Benefits:**
+
+- Pay once - it's 99 dollars (early-bird price).
+
+- Keyboard-first: a shortcut for every action. Everything is reachable in an instant. 
+
+- Automated AI scheduling, with full Google Calendar and Outlook sync.
+
+- Calendar + Weekly Board View. 
+
+- Quantum assistant: will be expanded in the future to offer AI suggestions on how best to structure and make the most of your day.
+
+- Full, Notion-like note creation, with embedded pages and rich notes. 
+
+At the moment, we host it. In the future, we'd like to offer local hosting or hosting under a backend you'll own, to give you a feeling of full ownership. 
+
+*What's the end goal?* 
+
+We'd like to become the Obsidian/Superhuman of productivity apps, with community designed add-ons and features. As well as calendar and notes, we'd love to bring in email and intra-team chat too! 
+
+It's available on Web and MacOS today, with a future Windows, Linux, iOS and Android app coming soon. (If you buy the early-bird one-time license today, you'll get these for no extra charge). 
+
+We'd love all feedback, good and bad! ",
+1i59jri,"The Best 10 Chrome Extensions to Increase Your Productivity
+",VON09,28,0.92,4,2025-01-20 02:56:12,https://www.reddit.com/r/ProductivityApps/comments/1i59jri/the_best_10_chrome_extensions_to_increase_your/,https://www.reddit.com/r/ProductivityApps/comments/1i59jri/the_best_10_chrome_extensions_to_increase_your/,True,"Here's a list of browser extensions I use every day.
+
+# 1. Open Multiple URLs
+
+https://preview.redd.it/indyb0r8l0ee1.png?width=777&format=png&auto=webp&s=ca80c1e9e4f545c1dc8060d03441aaecf4d06335
+
+Open multiple URLs with just a single click. It is a useful tool for anyone who frequently needs to open a list of links simultaneously. This saves you the time and effort of manually opening each link individually.
+
+Link: [Open Multiple URLs — Chrome Web Store](https://chromewebstore.google.com/detail/open-multiple-urls/oifijhaokejakekmnjmphonojcfkpbbh?hl=en)
+
+# 2. Color Links
+
+https://preview.redd.it/hcsgd7s9l0ee1.png?width=1147&format=png&auto=webp&s=0285f038033e334b158139d9ba1aeefa7e006edf
+
+This extension changes the color of visited links in Google search results to whatever color you want
+
+Link: [Color Links — Chrome Web Store](https://chromewebstore.google.com/detail/color-links/hiponeioelghhaljfflaaflpccedbdem)
+
+# 3. Raindrop.io
+
+https://preview.redd.it/ptzlnswal0ee1.png?width=720&format=png&auto=webp&s=6b4e6ef9c0c249a4a2793558e7fa00e012aa1286
+
+This extension allows you to manage bookmarks, highlights, annotations, and tabs. The best thing about it is that you can search the full favorites collection and use tags to organize your bookmarks
+
+Link: [Raindrop.io — Chrome Web Store](https://chromewebstore.google.com/detail/raindropio/ldgfbffkinooeloadekpmfoklnobpien)
+
+# 4. Linkclump
+
+https://preview.redd.it/fxnpg7mbl0ee1.png?width=800&format=png&auto=webp&s=8706c21dd733f24fc8508e359a38fd618412e521
+
+It lets you open, copy, or bookmark multiple links simultaneously.
+
+Link: [Linkclump — Chrome Web Store](https://chromewebstore.google.com/detail/linkclump/lfpjkncokllnfokkgpkobnkbkmelfefj)
+
+# 5. OneTab
+
+https://preview.redd.it/oefm7v9cl0ee1.png?width=800&format=png&auto=webp&s=24b83fa6cd79500edac974c4fc90bfebc72d790b
+
+Link: [OneTab — Chrome Web Store](https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall)
+
+# 6. AHA Music — Song Finder for Browser
+
+Simply Shazam for the browser!
+
+Link: [AHA Music — Song Finder for Browser — Chrome Web Store](https://chromewebstore.google.com/detail/aha-music-song-finder-for/dpacanjfikmhoddligfbehkpomnbgblf)
+
+# 7. Clickbait Remover for Youtube
+
+https://preview.redd.it/u3cege7dl0ee1.png?width=800&format=png&auto=webp&s=bdece0158c03f19034801315222148732b17414a
+
+give you a thumbnail based on a frame from the video instead of clickbait
+
+Link: [Clickbait Remover for Youtube — Chrome Web Store](https://chromewebstore.google.com/detail/clickbait-remover-for-you/omoinegiohhgbikclijaniebjpkeopip)
+
+# 8. Read Aloud: A Text-to-Speech Voice Reader
+
+
+
+Text to Speech Voice Reader
+
+Link: [Read Aloud: A Text to Speech Voice Reader — Chrome Web Store](https://chromewebstore.google.com/detail/read-aloud-a-text-to-spee/hdhinadidafjejdhmfkjgnolgimiaplp)
+
+# 9. Timestamped YouTube Comments
+
+https://preview.redd.it/rzs3aftel0ee1.png?width=800&format=png&auto=webp&s=5f3bb6e1e076eab23f12d59403c8679732fa62f1
+
+See timestamped comments as you watch
+
+Link: [Timestamped YouTube Comments — Chrome Web Store](https://chromewebstore.google.com/detail/timestamped-youtube-comme/gnpppldhfbbagiaalkddddajadhlgofm)
+
+# 10. ReadLayer: automatic highlights in Web & PDF
+
+https://preview.redd.it/ivft2lffl0ee1.png?width=800&format=png&auto=webp&s=684794d6ab985f09da836be00f3979772886b155
+
+make you search multi-keyword at the same time
+
+Link: [ReadLayer: automatic highlights in Web & PDF — Chrome Web Store](https://chromewebstore.google.com/detail/readlayer-automatic-highl/lbgbannheedhlpkkemmimeilbobnkcca)",App
+1hrzknt,I built an app where you can schedule task directly to calendar in seconds,whatinsidethebox,28,0.9,33,2025-01-02 23:18:05,https://www.reddit.com/r/ProductivityApps/comments/1hrzknt/i_built_an_app_where_you_can_schedule_task/,https://i.redd.it/dsq497kfbmae1.png,False,,
+1bc7xwo,Day Planner (Link in replies),shiatra,27,0.97,16,2024-03-11 22:23:26,https://www.reddit.com/r/ProductivityApps/comments/1bc7xwo/day_planner_link_in_replies/,https://www.reddit.com/gallery/1bc7xwo,False,,
+1hspf7r,AI to-do list apps,gandalfbutbetter,29,0.94,49,2025-01-03 21:18:10,https://www.reddit.com/r/ProductivityApps/comments/1hspf7r/ai_todo_list_apps/,https://www.reddit.com/r/ProductivityApps/comments/1hspf7r/ai_todo_list_apps/,True,"Hey everyone,
+
+with 2025 I feel like we all made some promises to ourselves and set some goals.
+
+But to keep those promises and reach those goals we need a plan, and every plan has steps.
+
+That is why I'm searching for a simple to-do list app combined with the power of AI. If it has a calendar feature even better.
+
+Is there anything like this out in the market? What are you using.
+
+Soo far I've been using a pen and a piece of paper for my to-do list and google calendar.
+
+Thanks, *gandalfbutbetter*",
+1haevhn,I built an AI that stops you from doomscrolling,__miles___,29,0.85,15,2024-12-09 22:49:36,https://www.reddit.com/r/ProductivityApps/comments/1haevhn/i_built_an_ai_that_stops_you_from_doomscrolling/,https://www.reddit.com/gallery/1haevhn,False,,App
+1egyzwt,"I made an app to help with that ""getting started"" struggle",evano21,27,0.94,29,2024-08-01 02:59:10,https://www.reddit.com/r/ProductivityApps/comments/1egyzwt/i_made_an_app_to_help_with_that_getting_started/,https://www.reddit.com/r/ProductivityApps/comments/1egyzwt/i_made_an_app_to_help_with_that_getting_started/,True,"Hi all,
+
+I've always struggled with the hardest part of any task - just getting started. That initial resistance can be paralyzing.
+
+I created ZapTask, a simple app (my first ever published!) designed to help overcome that initial inertia. Here's how it works:
+
+* Hit the ""Zap"" button
+* Get a random task from your task list
+* A 60-second timer starts
+* Do the task for just that one minute
+
+When the timer's up, you can stop or keep going if you're in the flow
+
+The idea is to make starting easy and quick, and often once you've started, it's easier to keep going. Receiving a random task from your list makes it feel more like fate in my eyes, making the user more inclined to accept doing the task.
+
+The app is free and has no ads. I genuinely want to help others who struggle with this like I do. I'd be ecstatic to have my first ever users and feedback to make my app better. Let me know any features you think should be added.
+
+Currently the app is being reviewed by Apple in order to be published to the App store. I'll update this post when it goes through.
+
+EDIT:
+
+- Thank you so much everyone for the support and kind words. I actually am adding a couple more features before it fully gets pushed to the app store. I'll keep everyone updated!
+
+- grammar
+
+- The first version of the app is out! Please feel free to try it out and give out any feedback. Sort of nervous with people supporting and having expectations haha. ",
+1dnokb7,What apps do you use that have a one-time premium purchase?,jej_claexx,26,0.97,60,2024-06-25 02:42:22,https://www.reddit.com/r/ProductivityApps/comments/1dnokb7/what_apps_do_you_use_that_have_a_onetime_premium/,https://www.reddit.com/r/ProductivityApps/comments/1dnokb7/what_apps_do_you_use_that_have_a_onetime_premium/,True,"I’m looking for some new productivity apps with a one-time premium purchase option, and was wondering which ones you guys use? Thanks in advance! ",Request
+1bil1sc,Preview websites without opening them in a new tab,cocosin,27,1.0,16,2024-03-19 19:34:41,https://www.reddit.com/r/ProductivityApps/comments/1bil1sc/preview_websites_without_opening_them_in_a_new_tab/,https://v.redd.it/e2kxyjkxrapc1,False,,
+1i96ewc,A customizable cross-platform ADHD-friendly sidekick,Zer0-Fractal,39,0.9,95,2025-01-25 02:54:07,https://www.reddit.com/r/ProductivityApps/comments/1i96ewc/a_customizable_crossplatform_adhdfriendly_sidekick/,https://www.reddit.com/gallery/1i96ewc,False,,App
+1hb1h6z,Productivity tools shouldn't end up requiring more work,GreatInvestigator112,27,0.82,23,2024-12-10 18:44:50,https://www.reddit.com/r/ProductivityApps/comments/1hb1h6z/productivity_tools_shouldnt_end_up_requiring_more/,https://www.reddit.com/r/ProductivityApps/comments/1hb1h6z/productivity_tools_shouldnt_end_up_requiring_more/,True,"Full disclosure, I'm a co-founder of a new productivity app (Weave) that is in development phase and we're planning to launch in March 2025.
+
+This whole journey honestly started because I was always way too lazy for any kind  of productivity app. Be in scheduling, task management, or just reminders. I would have this moment where I decide ***""I'm going to be a productive person""*** which would inevitably lead me down a rabbit hole of researching the 'best' productivity app.
+
+My google search history would be filled with ""TickTick vs ToDoist, is Things 3 worth it, Notion templates for productivity"". Eventually I would settle on something (I've tried them all by now) and for a month or two a at a time, things would be great. I'd be flying and just oh so organized. I'd have it all planned out, sorted by projects, into neat folders, I'd create tags. Everything I had to do went into the app of choice, labelled, filed, and given a time for me to actually do it.
+
+Slowly but surely, I'd eventually burn out. The excitement of keeping everything neat and together would eventually run dry and I'd have to keep going on determination alone, something that many many people do to great success. But as I mentioned, I'm lazy. My inbox would be full of unscheduled tasks as the desire I have to keep things going withered away.
+
+I always thought it shouldn't be that hard. Productivity apps are supposed to help not give me more work... right? So, we made our own. It's simple, requires little action, and maintains itself.
+
+The key points are simple
+
+* It schedules your task automatically
+* You set when your working periods are (e.g 9am-1pm, 2pm-6pm)
+* Take breaks and it will be factored into your schedule
+* Swap a task out if you decide you don't like what has been scheduled
+
+After using many apps that millions love but we don't, we decided to build something that works for us and now that we're getting closer to launching, I wanted to share what we've been up to with you. Hopefully if you've been searching for something that's simple but still gets the job done, you'll find in us something that helps.
+
+Check out our *rudimentary* [website](http://intotheweave.com) and if you're at all interested you can register for our waiting list!",
+1h4as43,LinkedIn Job Application Automation ( autojobs.site ),simasousa15,26,0.93,4,2024-12-02 00:39:15,https://www.reddit.com/r/ProductivityApps/comments/1h4as43/linkedin_job_application_automation_autojobssite/,https://i.redd.it/b85ijlczca4e1.png,False,,
+1g54voa,"HelloHabit - New Home Screen ""Routine View"" [25 Free Access Codes Available]",hellohabit,26,0.91,65,2024-10-16 22:53:56,https://www.reddit.com/r/ProductivityApps/comments/1g54voa/hellohabit_new_home_screen_routine_view_25_free/,https://v.redd.it/5835w6bck5vd1,False,,
+1fujaq3,"I've downloaded tons of apps, yet I use them for a day or half a day and never use them again",tswaves,26,1.0,32,2024-10-02 21:13:18,https://www.reddit.com/r/ProductivityApps/comments/1fujaq3/ive_downloaded_tons_of_apps_yet_i_use_them_for_a/,https://www.reddit.com/r/ProductivityApps/comments/1fujaq3/ive_downloaded_tons_of_apps_yet_i_use_them_for_a/,True,"I don't know what is wrong with me. I work from home and I am falling behind. Obviously I care enough about my issue to research, post in here, and try my best but it feels like I'm climbing mount everest some days with how distracted, lethargic, behind I am, and more.
+
+  
+How do you all keep persistent? Every app I use is great and then I just fall off the wagon and go back to unorganized. For god sake, I have over 1k work emails and 10+ tasks just piling up. I am willing to admit maybe I am lazy? 
+
+  
+I don't know if it's just working from home or what but I am having so much trouble staying productive, motivated, on top of things. Do I have ADHD? This is somewhat rhetorical and maybe not the best subreddit to vent, but I wish I had the follow-through to join this community and actually use the apps you are all cheering and supporting.
+
+  
+Anyone have any advice? I'm tired of being this way.",
+1cb9qcy,I'm looking for a free or almost free app with similar interface.,Rio3000,26,0.96,51,2024-04-23 22:28:49,https://www.reddit.com/r/ProductivityApps/comments/1cb9qcy/im_looking_for_a_free_or_almost_free_app_with/,https://i.redd.it/5ssku405f9wc1.png,False,,Request
+1buxo7h,How I increase focus by limiting meetings to a one hour time window...,thesunswarmth,26,1.0,1,2024-04-03 22:24:22,https://www.reddit.com/r/ProductivityApps/comments/1buxo7h/how_i_increase_focus_by_limiting_meetings_to_a/,https://www.reddit.com/r/ProductivityApps/comments/1buxo7h/how_i_increase_focus_by_limiting_meetings_to_a/,True,"This is how I stay more focused, and stop meetings from killing my my Zen-master focus! ☯️  
+I ensure that my meetings are within a one hour time window.  
+|  
+However, I also don't want to limit my calendar to the preset availability of 1-2pm, as I don't really care what time of day I devote to meetings and i also have clients across multiple timezones.  
+After a couple hours of testing, I built an automation, that you're all welcome to use on Make.com for free - you can edit the parameters yourself to suit your preferences.  
+If you'd like this automation please comment below, then maybe the mods will let me share the links.
+
+I have a Json file for the Make.com 'blueprint' that you can freely copy from my Google drive folder - Waiting for Mods to let me share this in the comments...  
+I also have an explainer video I can share... Cheers!  
+MODS: Please let me share the free Google drive and Loom explainer link below",
+1bb3slz,Website blocker on your new tab,cocosin,26,0.96,12,2024-03-10 12:11:13,https://www.reddit.com/r/ProductivityApps/comments/1bb3slz/website_blocker_on_your_new_tab/,https://v.redd.it/0axp0ozg7gnc1,False,,App
+1gtxv43,Suggest just one app,Sea-Duck-9031,25,1.0,51,2024-11-18 11:11:22,https://www.reddit.com/r/ProductivityApps/comments/1gtxv43/suggest_just_one_app/,https://www.reddit.com/r/ProductivityApps/comments/1gtxv43/suggest_just_one_app/,True,If you have to choose only one Android/iOS productivity app that you use regularly and that has significantly helped you in streamlining your daily routine which one would it be? ,
+1ec2piq,The Best AI Bookmarking Tools for Organizing Your Online Content,paulrchds6,24,0.89,3,2024-07-26 00:21:02,https://www.reddit.com/r/ProductivityApps/comments/1ec2piq/the_best_ai_bookmarking_tools_for_organizing_your/,https://www.reddit.com/r/ProductivityApps/comments/1ec2piq/the_best_ai_bookmarking_tools_for_organizing_your/,True,"With the amount of content we consume daily, it's becoming increasingly important to have a reliable way to save and organize interesting stuff we find online. I've been exploring various AI-powered bookmarking tools, and I thought I'd share my findings with you all.
+
+Here's a rundown of some top contenders:
+
+1. [~Recall~](https://www.getrecall.ai/?t=7): a relatively new tool that just got Product of the Month on Product Hunt. It lets you quickly summarize and save any online content from YouTube videos to articles, podcasts, and more into a personal knowledge base. What sets Recall apart from other tools is that it stores the content in a knowledge graph that automatically finds connections with other content you have saved.
+2. [~Raindrop~](https://raindrop.io/?t=7): Simple, fast, and reliable, Raindrop has been a go to app for many users for years. It offers smart collection suggestions and saves entire web pages in a reader friendly format. It has extensive app integrations and just recently they have added AI tag suggestions. I found their tag suggestions pretty good and they usually pick from tags you already have which is super useful.
+3. [~mymind~](https://mymind.com/?t=7): They are the pioneers of AI-organized bookmarking. mymind offers automatic AI tagging and summaries, however, the tagging can be inaccurate which sometimes makes content hard to find and you have to resort to manual tags. The summaries are also really brief and don’t provide a lot of detail.
+4. [~Aboard~](https://aboard.com/?t=7): The Verge described Aboard as so: “It’s like Pinterest meets Trello meets ChatGPT meets the open web. And it can turn itself into almost anything you need”. I found it a bit complicated to use but essentially it’s a way to collect and organize information using AI.
+5. [~Pinterest~](https://www.pinterest.com/?t=7): Often underrated for general content organization, Pinterest has a strong recommendation algorithm for recommending related content and a clean, user-friendly interface.
+6. [~MyMemo~](https://www.mymemo.ai/?t=7): Inspired by mymind, MyMemo generates AI insights and summaries from online content. It features an AI chat for easy content retrieval and a unique ""Memocast"" feature that turns saved content into podcasts. The idea seems great but when I gave it a try, the results from the chat interface weren’t very good.
+7. [~Fabric~](https://fabric.so/?t=7): This app features an AI assistant for finding saved items and discovers similar content. It offers app integrations for potential automation and auto-saves screenshots for easy annotation.
+
+Have you tried any of these tools? What's your go-to method for organizing online content? 
+
+",App
+1e606ht,Do Push-ups or Walk steps to use your social media apps!,DonOfAustins,25,0.91,13,2024-07-18 07:42:44,https://www.reddit.com/r/ProductivityApps/comments/1e606ht/do_pushups_or_walk_steps_to_use_your_social_media/,https://v.redd.it/344pdc2gr6dd1,False,,App
+1cazuy4,Introducing Narafy,Joshua_Narafy,25,1.0,3,2024-04-23 14:30:44,https://www.reddit.com/r/ProductivityApps/comments/1cazuy4/introducing_narafy/,https://www.reddit.com/r/ProductivityApps/comments/1cazuy4/introducing_narafy/,True,">TLDR: We’re a brand new notes app that’s just launched, we’ve got some new takes, we’re looking to grow, and we’re always looking for feedback. Check us out at [Narafy.com](https://narafy.com/).
+
+Over the past year we’ve been on a journey to build a new type of note taking app. Something that people can use as a central pillar to their work and life. A personal knowledge bank, with a focus on making it easier to manage and access your most important information.
+
+So, here's the basics of what you should know.
+
+# Simple Notes
+
+This is a no brainer. Notes by nature should be simple; simple to write, simple to store, simple to find.
+
+# Tags & Stacks
+
+We’ve taken a different approach to working with your notes.
+
+**Tags** are common in notes apps but working with them can be painful. Say you tag some notes as 'Meeting note' and others as 'Project A'. It should be simple to view notes that are tagged as both, but it's not. Do tags work like folders? Should you create a 'Project A' folder and tag notes inside it?
+
+**Tags** are at the core of Narafy, but we’ve combined them with a new approach we’re calling **Stacks**. We call them this because it allows you to easily create **Stacks** of notes.
+
+**Stacks** let you group and switch between different tag combinations—like moving from 'Project A & Meeting Notes' to 'Project A & Feature Specification'.
+
+You can save your favourite combinations of **Tags** and have multiple tabs on the go at the same time, making it easy switch from topic to topic without losing your place.
+
+https://preview.redd.it/b07tlr9u17wc1.png?width=4566&format=png&auto=webp&s=3a5587ef48f4d2037cdf473e1cc53bf3e6704a06
+
+# AI
+
+We’re not trying to slap a AI chatbot into a notes app and call it a day. We want to create experiences that genuinely allows you to benefit from the power of AI. You work with an AI assistant rather than a back and forth conversation that you’ve seen a million times.
+
+We’ve started with some AI features to help continue your thoughts, summarise you notes, suggest questions to ask, talk to your notes as well as create custom AI commands.
+
+We’re just getting started. There’s so much more we have planned in this space.
+
+# Help shape us
+
+We are going to build Narafy for the people using our platform. Which rough edges do we need to smooth? How do we make Narafy work for you?
+
+We want to try new things, take some risks and ultimate build a new standard. We’re keen to hear what you have to say.
+
+Give us a go and send us some feedback. We want to your your opinions, concerns, ideas and everything in between and are ready to respond.
+
+Available now on Windows and macOS with iOS and Android coming very soon.
+
+Check us out at [Narafy.com](http://narafy.com/)",App
+1blwwfb,Scattered adhd brain,Late-Yak-7703,26,1.0,20,2024-03-23 22:24:47,https://www.reddit.com/r/ProductivityApps/comments/1blwwfb/scattered_adhd_brain/,https://www.reddit.com/r/ProductivityApps/comments/1blwwfb/scattered_adhd_brain/,True,"Anyone have suggestions on any productivity apps or software that help you plan your month overall, compared to just focusing on a day planner/weekly? 
+
+I work independently and feel a lot of programs focus on team collaboration. And for work, instead of the day to day tasks,  I have a lot of events / traveling and I like to view my things as overall monthly. With my adhd brain, a normal calendar isn’t cutting it anymore and I’m constantly scattered / forget events that are upcoming. ",
+1bdsx1n,New productivity App in town; Giving away Free Lifetime Plan to Early Adopters,meysoHQ,26,1.0,56,2024-03-13 20:01:44,https://www.reddit.com/r/ProductivityApps/comments/1bdsx1n/new_productivity_app_in_town_giving_away_free/,https://www.reddit.com/r/ProductivityApps/comments/1bdsx1n/new_productivity_app_in_town_giving_away_free/,True,"I just Released the alpha of my Productivity web application.
+
+Meyso is a productivity tool that allows you to Get More Done: centralize tasks and boost productivity by focusing on your goal. My goal is to build the ""Ultimate productivity tool"" to help you achieve more, stress less, and grow faster.
+
+At this stage, the app offers Habit Tracking, Task Management, Pomodoro, Focus Mode with ambient experience, and Pages where you can track separate projects. There is also high-level customization that comes with a few widgets.
+
+I am offering a limited time >> Free Lifetime Plan << to curious souls interested in signing up and adapting the product. Your participation would allow me to better understand your needs and build the product to solve your problems.
+
+If you are curious, check out the app here and sign up > [Mey.so](http://mey.so/) <
+
+And - if you are not signing up, I still would love your feedback.
+
+https://preview.redd.it/xja8xiuw34oc1.jpg?width=2252&format=pjpg&auto=webp&s=6f334f92bc55e1adbff42427c132516df752044e",App
+1i2m0cq,Why is planning a productive day still so overwhelming? How do you all do that ? ,SignalPractical4526,24,0.96,16,2025-01-16 15:58:27,https://www.reddit.com/r/ProductivityApps/comments/1i2m0cq/why_is_planning_a_productive_day_still_so/,https://www.reddit.com/r/ProductivityApps/comments/1i2m0cq/why_is_planning_a_productive_day_still_so/,True,"Hey everyone,
+
+Lately, I’ve been struggling to plan my day in a way that actually works. I’ve tried almost every productivity tool out there—task managers, calendars, notes apps—but it still feels like I’m juggling too much, and I end up overcommitting and underachieving.
+
+Here are some of the issues I keep running into:
+
+1. **Planning feels unrealistic**: I never know how much time to assign to tasks, and I often overestimate what I can actually get done.
+2. **Prioritization is confusing**: It’s hard to decide what to do first or what’s most important.
+3. **Too many tools**: I’m constantly switching between apps for tasks, notes, and reminders—it’s exhausting.
+4. **Lack of support for execution**: Once I have my plan, I don’t always stick to it. Breaking tasks into manageable steps feels like more work.
+5. **Progress feels invisible**: I get things done, but I don’t feel like I’m making real progress toward my bigger goals.
+
+Does anyone else feel this way? How do you manage your day-to-day planning without feeling overwhelmed?
+
+I’m really curious to know if others are facing similar issues or if it’s just me missing something obvious. Would love to hear your thoughts or tips!",App
+1gw3xof,Built a learning app that teaches you anything as a reddit feed ,FellowKidsFinder69,23,0.97,7,2024-11-21 06:40:32,https://www.reddit.com/r/ProductivityApps/comments/1gw3xof/built_a_learning_app_that_teaches_you_anything_as/,https://v.redd.it/1hhclyden52e1,False,,App
+1gqdcu2,"Just Launched: Zenleaps - A Simple, Offline-First Productivity App! Tasks, Notes and Lists all in one.[Free on Android]",WalksSlowlyInTheRain,24,1.0,3,2024-11-13 19:22:43,https://www.reddit.com/r/ProductivityApps/comments/1gqdcu2/just_launched_zenleaps_a_simple_offlinefirst/,/r/zenleaps/comments/1gq9h79/just_launched_zenleaps_a_simple_offlinefirst/,False,,App
+1g3h4m6,Best time-blocking app I have found,ulysses_mcgill,28,0.91,33,2024-10-14 19:59:51,https://www.reddit.com/r/ProductivityApps/comments/1g3h4m6/best_timeblocking_app_i_have_found/,https://www.reddit.com/r/ProductivityApps/comments/1g3h4m6/best_timeblocking_app_i_have_found/,True,"For years I’ve been a loyal Todoist user, but after reading Nir Eyal’s *Indistractable* where he emphasizes the efficacy of time blocking, I decided to give automated/dynamic time blocking an earnest try. (Todoist recently added great calendar functionality, but time-blocking is difficult because scheduled tasks don’t automatically adjust if they are not completed on time.)  
+
+I started with Motion but was largely disappointed. Motion feels like it is more built for teams than individuals, the Android app doesn’t work well, it doesn’t have an inbox feature for quick-capturing tasks, and overall I found the UI clunky and hard to read. I then spent a lot of time looking into other dynamic personal auto-scheduling/time-blocking apps. Skedpal and Reclaim were close but were still were missing critical features. I then came across Flowsavvy and it has been a total game changer for me. It feels like someone built the exact app I was looking for. It is simple but powerful, its web app and mobile apps integrate flawlessly, and it was easy to connect my calendars and add my tasks to get started. I wake up every day feeling like the President of the United States, because every minute of my day is planned in advance to maximize efficiency and keep me focused on my most important tasks. If ever life happens and my schedule gets derailed, the app automatically recalculates my schedule. 
+
+If you’re looking for a good personal auto-scheduling / time-blocking  app, I highly recommend giving FlowSavvy a try. You can use the following link to get a free month of their Pro version: [https://my.flowsavvy.app/join/w8J4ns97Y](https://my.flowsavvy.app/join/w8J4ns97Y). I’m not affiliated with the company in any way. Just a very satisfied user. Happy to answer any questions here if there are any.",
+1e1dq7u,Which AI Productivity Apps Do You Use and Recommend?,vigneshvp,23,0.93,29,2024-07-12 15:20:40,https://www.reddit.com/r/ProductivityApps/comments/1e1dq7u/which_ai_productivity_apps_do_you_use_and/,https://www.reddit.com/r/ProductivityApps/comments/1e1dq7u/which_ai_productivity_apps_do_you_use_and/,True,"I'm curious to know about the AI productivity apps that you find most helpful in your daily lives. With so many options out there, it can be overwhelming to choose the right ones. I'd love to hear your recommendations and experiences.",App
+1dhy8ja,Very Simple Habit Tracking App  & Completely Free & Open Source,musta-pollo,26,0.94,17,2024-06-17 19:05:40,https://www.reddit.com/r/ProductivityApps/comments/1dhy8ja/very_simple_habit_tracking_app_completely_free/,https://www.reddit.com/gallery/1dhy8ja,False,,
+1d8otgl,"Huly.io, an open-source alternative to Linear, Jira, Notion (just launched on Product Hunt!)",abigail_hardcoreeng,29,0.97,15,2024-06-05 18:04:21,https://www.reddit.com/r/ProductivityApps/comments/1d8otgl/hulyio_an_opensource_alternative_to_linear_jira/,https://www.reddit.com/r/ProductivityApps/comments/1d8otgl/hulyio_an_opensource_alternative_to_linear_jira/,True,"I'm excited to share a new free open source platform with this community! [**Huly.io**](http://Huly.io) is an all-in-one project management solution for teams, with integrated **task tracking**, **messaging**, **virtual office** and **collaborative document editing** and **file drive** -- everything you need to manage workflows all in one place. Of course I'm naturally biased because I'm on the team, but I've been using Huly for my own personal projects for several months and can't recommend it enough!
+
+Because the platform is relatively new there are constantly new features being added and the team is super responsive in their Slack community. As part of the team I'm also working on creating documentation and tutorials on YouTube, so even more resources will be available in the future to help users get the most out of the platform.
+
+Huly launched on Product Hunt today (https://www.producthunt.com/posts/huly-io) -- feel free to add an upvote if you like the product! I'm happy to hear your feedback as well! :)",App
+1cs7dhp,"Looking for the ultimate to-do list, project manager, AI scheduler app/website",ExtremeVegetable2639,27,0.97,153,2024-05-15 05:40:12,https://www.reddit.com/r/ProductivityApps/comments/1cs7dhp/looking_for_the_ultimate_todo_list_project/,https://www.reddit.com/r/ProductivityApps/comments/1cs7dhp/looking_for_the_ultimate_todo_list_project/,True,"Hello!
+
+I have severe ADHD and I'm trying to get into improve my routines and time management. I've looked at a lot of apps/websites but none have ALL of these features I'm looking for. This is taking a ton of time to find the best one, so I thought I'd ask here to see if anyone knows of one. Thank you in advance!!! 
+
+Here's what I'm looking for:
+
+* **Project Breakdown**: The ability to break down projects into smaller tasks or categories.
+* **Statistics/Analytics**: The tool should have some form of statistics or analytics to track progress of how much time I spend on things or for habit tracking
+* **Categories/Tags**: The ability to categorize tasks, ideally beyond just ""work"" and ""personal.""
+* **Preferred Times for Tasks**: The option to set preferred times for completing tasks.
+* **Habit Builder:** A way to schedule recurring tasts/events
+* **AI Scheduler**: A tool with an AI scheduler.
+* **Flexibility with Deadlines**: The ability to handle tasks with or without deadlines 
+
+Here are the websites/apps I've looked at so far:
+
+* Sunsama
+   * Breaks down projects
+   * Has stats
+   * Doesnt have a todo list?
+* Todoist
+   * Has projects/categories
+   * Can break down tasks
+   * No AI scheduler
+   * No stats
+* ~~Akiflow~~ 
+* ~~Motion~~ 
+* Reclaim
+   * Doesnt break down projects
+   * Has stats
+   * Doesn’t have more categories than work & personal?
+* Omnifocus
+   * No website?
+* Asana
+   * Has stats
+   * Can breakdown tasks
+   * Doesnt have habits
+   * Doesnnt have schedule
+* Flowsavvy
+   * Cant change time of tasks
+   * Needs deadlines
+* Skedpal
+   * Can add preferred times to do task
+* Focuster
+   * No stats
+* TimeHero
+* Taskplanner
+* Routine
+   * No stats",Request
+1huvfuu,Tired of writing everything down so I built a voice based AI app,xxxxfactor,25,0.9,47,2025-01-06 15:12:28,https://www.reddit.com/r/ProductivityApps/comments/1huvfuu/tired_of_writing_everything_down_so_i_built_a/,https://i.redd.it/u19e8sjqgcbe1.png,False,,App
+1gtfdm1,Any good Black Friday sales on productivity apps? Share any you find here! ,Fair-Bluebird-253,23,0.96,49,2024-11-17 20:31:42,https://www.reddit.com/r/ProductivityApps/comments/1gtfdm1/any_good_black_friday_sales_on_productivity_apps/,https://www.reddit.com/r/ProductivityApps/comments/1gtfdm1/any_good_black_friday_sales_on_productivity_apps/,True,I signed up for Sintra for 50% off. I’m excited to test it out. It made me wonder if there are any other Black Friday sales worth checking out. Share any deals you find below! 👇 ,
+1g4w3dl,I made an app that turns your voice into organized notes,Infamous-Cup-6817,23,0.93,13,2024-10-16 15:53:54,https://www.reddit.com/r/ProductivityApps/comments/1g4w3dl/i_made_an_app_that_turns_your_voice_into/,https://v.redd.it/4nj2gr0ah3vd1,False,,App
+1f2hixt,I built a tool that lets you talk to todoist to capture and manage tasks faster,dqnamo,24,0.93,7,2024-08-27 19:18:40,https://www.reddit.com/r/ProductivityApps/comments/1f2hixt/i_built_a_tool_that_lets_you_talk_to_todoist_to/,https://v.redd.it/iy989c48o7ld1,False,,
+1dk5k3x,What’s everyone’s favorite app for learning? ,thesaga27,24,0.97,17,2024-06-20 12:39:55,https://www.reddit.com/r/ProductivityApps/comments/1dk5k3x/whats_everyones_favorite_app_for_learning/,https://www.reddit.com/r/ProductivityApps/comments/1dk5k3x/whats_everyones_favorite_app_for_learning/,True,"I’m looking for apps that are geared towards life long learning and help you learn efficiently. 
+
+I’m not a student so I don’t have all day to grind, so I’m looking for an app where I can easily pick up where I left off. 
+
+Thanks. ",
+1c3yhk1,"My friends and I (All 16) are building a cool productivity app, check it out!",PurposeDisastrous109,23,0.87,17,2024-04-14 22:39:00,https://www.reddit.com/r/ProductivityApps/comments/1c3yhk1/my_friends_and_i_all_16_are_building_a_cool/,https://www.reddit.com/r/ProductivityApps/comments/1c3yhk1/my_friends_and_i_all_16_are_building_a_cool/,True,"Hello everyone!  
+My friends and I recently revealed our startup Factful to the public. Factful is like Grammarly on steroids, but with a twist! Not only does it catch all sorts of errors with our custom fact-checking engine, but it's also your personal mentor, dishing out tailored suggestions based on your history. From recommending top-notch courses to highlighting common pitfalls, Factful's got your back!
+
+Our trailer: [https://www.youtube.com/watch?v=g5X0B00YRhc](https://www.youtube.com/watch?v=g5X0B00YRhc)
+
+Currently, we're meticulously fine-tuning Factful during our private testing phase. But we'd love your help to make it even better! If you're interested in joining our testing team, shoot us an email at [contact@factful.io](mailto:contact@factful.io). We will be launching the product to the public in 1-2 months.
+
+You can check us out at the following  
+website: [https://factful.io/](https://factful.io/) (you can join a waitlist)  
+producthunt: [https://www.producthunt.com/posts/factful](https://www.producthunt.com/posts/factful)  
+linkedin: [https://ca.linkedin.com/company/factfulpage](https://ca.linkedin.com/company/factfulpage)",App
+1bc1imq,To do list app recommendations (Android/windows),Character_Yogurt6084,23,0.97,18,2024-03-11 17:31:43,https://www.reddit.com/r/ProductivityApps/comments/1bc1imq/to_do_list_app_recommendations_androidwindows/,https://www.reddit.com/r/ProductivityApps/comments/1bc1imq/to_do_list_app_recommendations_androidwindows/,True,"I currently use google tasks but find the lack of ""masterlist"" frustrating since i have different lists of things i need to do (which i only use due to the lack of tags). 
+i want a to do list app that 
+1. can work with google calendar (shows tasks on my calendar)
+2. has tags
+3. has an Android widget
+4. has recurring tasks (for chores/routines)
+5. preferably does all of this without a subscription.
+6. can work on the web.
+does anyone have any recommendations?
+my browser (vivaldi) has a to do list function which syncs with my google list and shows all my tasks in one list (colour coded), so i only really have an issue with the Android app.",
+1i4l3ht,Where do you find apps? (obviously except for this sub),Mindless-Talk-1635,21,0.97,18,2025-01-19 05:30:47,https://www.reddit.com/r/ProductivityApps/comments/1i4l3ht/where_do_you_find_apps_obviously_except_for_this/,https://www.reddit.com/r/ProductivityApps/comments/1i4l3ht/where_do_you_find_apps_obviously_except_for_this/,True,I’m on the lookout for new apps to try. where do you usually find apps you love?,
+1i3cemq,"I built TalkNotes, an app that turns your morning thoughts and ideas into tasks, earned $112.32 from power users",Ornery-Length8689,21,0.82,53,2025-01-17 14:39:14,https://www.reddit.com/r/ProductivityApps/comments/1i3cemq/i_built_talknotes_an_app_that_turns_your_morning/,https://www.reddit.com/r/ProductivityApps/comments/1i3cemq/i_built_talknotes_an_app_that_turns_your_morning/,True,"Hi everyone,
+
+I recently built [TalkNotes](https://talknotes.tech/?ref=proapp), it uses a simple approach to manage my daily thoughts and tasks, and I wanted to share it with you all. The idea is to speak freely into a microphone about anything on your mind—meetings, emails, tasks—and let AI help organize it all. It turns your thoughts into a structured to-do list, notes, flashcards, and more.
+
+This approach has been a huge time-saver for me, especially compared to manually setting up traditional productivity apps every day. I thought it might resonate with others looking for a similar solution.
+
+If this sounds interesting, I’d love to hear your thoughts or suggestions. Feel free to share how you currently manage your daily tasks—always keen to learn from this community.
+
+Thanks for reading!
+
+P.S.: I’m also exploring ways to make my app even more helpful, so any feedback is greatly appreciated. 😊",App
+1hwf0ln,What’s your favorite productivity tip?,Substantial_Bee_8590,22,1.0,28,2025-01-08 13:39:12,https://www.reddit.com/r/ProductivityApps/comments/1hwf0ln/whats_your_favorite_productivity_tip/,https://www.reddit.com/r/ProductivityApps/comments/1hwf0ln/whats_your_favorite_productivity_tip/,True,I’m trying to get better at staying productive and would love to hear what works for you. Simple tips or habits—what’s made the biggest difference in your day?,
+1g2q1pd,Best Productivity APP of all time!,Substantial-Two-601,22,0.84,16,2024-10-13 19:19:16,https://www.reddit.com/r/ProductivityApps/comments/1g2q1pd/best_productivity_app_of_all_time/,https://www.reddit.com/r/ProductivityApps/comments/1g2q1pd/best_productivity_app_of_all_time/,True,"Hey guys, I don’t have an app right now, but I’ve got an idea for what might be the best productivity app ever. I'm not technical, and learning to build it would take some time, so I’m sharing it here because, after all, ideas are just ideas until they’re made real.
+
+So, I saw this image on X (Twitter) from a creator in Ukraine, and it’s exactly the kind of app I’ve always dreamed of whenever I look for a productivity app.
+
+https://preview.redd.it/6l4df7qa3jud1.png?width=273&format=png&auto=webp&s=fe5d715301d3ba1c4ddd9fe2e0dff33cc720e851
+
+Do you see the design? The thoughtfulness behind it? It’s epic.
+
+Now, let me tell you what my vision for the best productivity app looks like:
+
+**Key Concepts:**
+
+* **Mobile First** (iOS and Android)
+* **Sleek UI/UX**
+
+**Features:**
+
+1. **Simple yet powerful interface**: When you open the app, just like the image, you’d see all your tasks at a glance—your daily habits, priority tasks, total tasks, and even an estimate of when you’d be done for the day.
+2. **AI-driven**: It would heavily rely on AI, especially natural language processing. For example, adding a task or planning your day should be super intuitive. You could either type it out or simply record it. There’d be a ""plus"" button at the bottom of the screen to add tasks. When recording, the transcription wouldn’t be like Google’s basic version, but more like ChatGPT’s, which is far better and accurate.
+3. **Voice planning**: You could map out your day just by talking—literally brainstorming out loud. As you talk, it organizes your tasks by priority and syncs with your calendar, like Google Calendar or an in-built one.
+4. **Context-Based Task Lists**: Organize tasks based on context (e.g., @ home, work, errands) for easier planning.
+5. **Time management**: The app would automatically break tasks down into manageable pieces, assigning durations to each. It would help you avoid overloading yourself with tasks you can’t finish in a day. For instance, if you say you need to be free by 5 PM, it would arrange your tasks to fit that window, shifting lower-priority tasks to a “might do” section if there’s extra time.
+6. **Smart reminders**: AI would recognize your habits—when you eat lunch, when you typically work, and when you do your chores—and help structure your day accordingly. It would feel personal, like it’s tailored to you, not just another app giving you a checklist.
+7. **Cross-platform syncing**: The app would sync across devices, and I’d love to see future integrations with smartwatches like Apple Watch.
+8. **Minimalism done right**: I don’t want an overly complex app with 50 different tabs and sections. It should just have a main window showing today’s tasks, a pull-up drawer for all other tasks, and a simple settings page. Clean, minimal, and efficient.
+
+The philosophy here is simple: Productivity isn't just about getting more done. It's about focusing on the right things, at the right time, aligned with your energy levels, context, and priorities.
+
+In short, this app would make productivity feel natural and personal, using smart AI to do the heavy lifting and keeping your day organized without overwhelming you. That’s the dream productivity app for me. What do you guys think?
+
+",
+1g1lg2k,"I’ve got 10 productivity apps, and I still don’t know what I worked on last week...",Affectionate_Ask1983,22,1.0,28,2024-10-12 03:38:01,https://www.reddit.com/r/ProductivityApps/comments/1g1lg2k/ive_got_10_productivity_apps_and_i_still_dont/,https://www.reddit.com/r/ProductivityApps/comments/1g1lg2k/ive_got_10_productivity_apps_and_i_still_dont/,True,"I love trying out new productivity apps, but at this point, I feel like I’ve got too many tools and still no real solution for one thing—remembering what I actually worked on last week. Between task managers, note apps, and calendars, I’m still struggling to recall where I left off on projects or which document I was working on.
+
+So, I’ve been playing with this idea of a tool that screen-records and logs everything I do, so I can go back and see my workflow, without having to manually track everything. But, honestly, I don’t have anything to sell or promote—just wanted to vent because I feel like this is a huge gap in all these productivity tools we use.
+
+Would love to hear if you’ve got the same problem or thoughts on how to solve it.",
+1fo4eoc,"My friend built a TikTok-like app to address my struggle of having 2,000+ ""watch-later"" videos on YouTube",Straight_Tear_6468,22,0.96,4,2024-09-24 10:07:46,https://www.reddit.com/r/ProductivityApps/comments/1fo4eoc/my_friend_built_a_tiktoklike_app_to_address_my/,https://www.reddit.com/r/ProductivityApps/comments/1fo4eoc/my_friend_built_a_tiktoklike_app_to_address_my/,True,"Whenever I have a free moment, I scroll through YouTube and bookmark videos that catch my eye. However, I don’t put much effort into managing my ""watch-later"" list, which has led to an overwhelming collection of 2,000+ videos over time.  I also face a similar issue with my ""read-later"" lists in other apps like Instagram and LinkedIn.
+
+I always thought it would be amazing to have an app with a TikTok-style scroll to make browsing bookmarks enjoyable. So my friend developed [Stash - URL bookmarker](https://apps.apple.com/app/apple-store/id6541751295?pt=127107601&ct=Z5B9X2Q8K3R1&mt=8), an iPhone app that helps people like me to engage with saved content in a fun way. With a swipe experience similar to TikTok, I can now easily go through the content that I've bookmarked!
+
+Now, instead of going straight to YouTube when I have free time, I open this app first to enjoy my saved items.
+
+The app also sets a limit on bookmarks and includes auto-archive and auto-delete features, so that the bookmark list won’t become overwhelming over time.
+
+If you relate to my struggle and want a better way to manage and enjoy your saved content, check out the app [here](https://apps.apple.com/app/apple-store/id6541751295?pt=127107601&ct=Z5B9X2Q8K3R1&mt=8) and give it a try!
+
+**TL;DR:** I struggled to manage and go through bookmarked content across social media apps. My friend’s new app has helped me to browse them easily with a TikTok-style scroll — check it out [here](https://apps.apple.com/app/apple-store/id6541751295?pt=127107601&ct=Z5B9X2Q8K3R1&mt=8)!",App
+1eqj8uz,Overwhelmed by Too Many Productivity Apps – Need Recommendations to Simplify Life & Work Management!,Panda_Material,22,0.92,48,2024-08-12 22:37:19,https://www.reddit.com/r/ProductivityApps/comments/1eqj8uz/overwhelmed_by_too_many_productivity_apps_need/,https://www.reddit.com/r/ProductivityApps/comments/1eqj8uz/overwhelmed_by_too_many_productivity_apps_need/,True,"Hey everyone, I’m looking for recommendations on productivity apps to help streamline my life and work. I’m currently juggling too many apps to plan my day, and it’s hurting my productivity. I often find myself duplicating information to cover the gaps between them. I’m either on the hunt for that perfect unicorn all-in-one app or a simpler system with fewer apps that work seamlessly together. Any suggestions?
+
+**Currently I use:**
+
+1. **Microsoft To-Do** (Actionable checklist, wishlist of items, life management - I have 2 separate accounts for personal and work)
+2. **Evernote** (Discontinuing its use due its horrible paywall, but I use it to store reflections, rants, important information, random ideas, finances)
+3. **Trello** (To manage my inventory count of possessions like clothes, kitchenware etc, so I know what I 'need' to buy than 'want' to buy)
+4. **Click-Up** (Promising for project management at work but somehow a little feature rich, might look into using it more, but it's not simple)
+5. **Outlook Calendar** (for work and to share schedule with colleagues)
+6. **Google Calendar** (for personal appointments, syncs with my phone)
+7. **Trevor AI** (for time blocking but it doesn't seem to sync to outlook...)
+
+I'm looking for an app (or fewer apps) that can handle note-taking, information storage, goal setting, and creating checklists that sync with a calendar. Ideally, I'd like something versatile enough to manage both work and personal life (e.g., personal development, daily tasks, work projects). My current setup is a bit chaotic, so any recommendations or tips on systems that work well for you would be greatly appreciated. Thanks!
+
+**Edit:** Thank you everyone for all their recommendations! After much consideration and also using [https://noteapps.info/apps/compare](https://noteapps.info/apps/compare) to compare features, I've decided to go with these apps for the following reasons:
+
+**1. Amplenote**   
+*(Replaces Microsoft To-Do, Evernote, Trevor AI and can sync with Outlook & Google Calendar)*
+
+* Simple but effective methodology to action things: Jot > Note > Task > Calendar (i.e. time spent just doing it rather than customising my setup)
+* Minimal, Clean UI reduces mental clutter and gets me started on note-taking (Sidebar can be minimised from 3 to 1 pane that is much simpler and smaller than notion)
+* Functions really well as a scratch pad to record temporary information with the jots function, separating them from actual notes.
+* Has toggles like Notion but it's automatic, allows me to have detailed notes but information can be hidden through toggles to make it neater. 
+* Unlimited Notes
+* Has a Web app so I can use it on public or work PCs
+
+**2. Notion**  
+*(Replaces Microsoft To-Do, Evernote, Tello, Click-up, and can sync with Google Calendar)*
+
+* Beautiful options for customisation, plenty of templates, emojis, and the block based features allows me to give clear visual hierarchy to detailed notes.
+* Great for long-term storage as a knowledge library/database/wiki (i.e. your pretty and refined notes)
+* Dashboard feature, kanban board, checklist, lists, intricate database, feature rich but learnable through guides like this (e.g. [https://radreads.co/notion-tutorial/](https://radreads.co/notion-tutorial/) ) to help me get started.
+* Unlimited Notes
+* Has a Web app so I can use it on public or work PCs
+* Having more customisation options scales with having more knowledge or notes. These customisation options help to keep my ever-expanding library in check by keeping it very organised.",
+1dairny,Are there task management apps meant for one person?,rkarl7777,23,0.96,52,2024-06-08 00:29:35,https://www.reddit.com/r/ProductivityApps/comments/1dairny/are_there_task_management_apps_meant_for_one/,https://www.reddit.com/r/ProductivityApps/comments/1dairny/are_there_task_management_apps_meant_for_one/,True,I just want to organize my life and keep track of tasks.  Are there task management apps that are not business or team oriented?  Windows or Web.,
+1cyv4sl,I tried 30 AI article summarizers so you don’t have to: Here are my top 7 for different use-cases.,paulrchds6,22,0.87,7,2024-05-23 20:40:35,https://www.reddit.com/r/ProductivityApps/comments/1cyv4sl/i_tried_30_ai_article_summarizers_so_you_dont/,https://www.reddit.com/r/ProductivityApps/comments/1cyv4sl/i_tried_30_ai_article_summarizers_so_you_dont/,True,"There are plenty of AI article summarizers out there each offering something different in terms of features, performance and price. I tested about 30 of them to find out which work the best for different use-cases. Here are my top 7: 
+
+1. [Recall](https://www.getrecall.ai/?t=1PA) produced the best quality summaries over a wide range of formats (news, blogs, video). It has a browser extension which makes it convenient to use and it also has a knowledge base where you can save the summaries if you want to come back to them later.
+2. [Glasp](https://glasp.co/ai-summary) is a really neat tool - it also has a browser extension and can create summaries of a wide range of web pages. What sets it apart is its social aspect where you can share your web highlights and notes from any webpage with other users.
+3. [Jasper](https://www.jasper.ai/?t=3) created high-quality summaries and has plenty of features focussed towards marketers. Has a good user-friendly interface, multiple language options, and integrates with other writing tools. Downside is it's priced as a B2B tool so it's quite expensive.
+4. [QuillBot](https://quillbot.com/) is simple to use and the best part is it’s free. I use it if I quickly need to paraphrase something but it's not the best for longer form content.
+5. [TLDR This](https://tldrthis.com/) is another browser extension with automatic summarization with a single click. I would have ranked this higher because of its straightforward UI but on multiple pages it didn’t work for me.
+6. [Wordtune](https://www.wordtune.com/summarizer) is a very polished product and its browser extension offers features for writing content as well as summarizing it. It is focused on helping professionals get more done, faster.
+7. [Gemini](https://gemini.google.com/app) does a great job as an AI article summarizer - having full control of the prompt gives you more control of the summary. The down side is not having a browser extension like most of these other tools so you have to copy and paste and write your prompt each time.",
+1chkd6s,Stryde | An app that keeps you off your phone by letting you earn screentime based on steps & activity levels,getstrydeapp,22,0.92,3,2024-05-01 17:29:30,https://www.reddit.com/r/ProductivityApps/comments/1chkd6s/stryde_an_app_that_keeps_you_off_your_phone_by/,https://i.redd.it/idpk0oob1txc1.png,False,,
+1brfmt6,My problem with current day planner apps,mohamedaleem,25,0.96,34,2024-03-30 16:57:33,https://www.reddit.com/r/ProductivityApps/comments/1brfmt6/my_problem_with_current_day_planner_apps/,https://www.reddit.com/r/ProductivityApps/comments/1brfmt6/my_problem_with_current_day_planner_apps/,True,"Many ways to manage your day and be more productive. But here i speak on specific type of day planner apps. The one which list tasks one after another where the order matters. One popular app in this genre is “structured” app. 
+
+My problem is that they are not flexible enough to react to day changes, which ruin your plan quickly. As example you think you would spend one hour in a task, to find out it took 2 hours instead. Now i want the app to shift all tasks start times And see how this would affect the rest of my plan. Most importantly i want ways to quickly adjust the plan without making any calculations in my head. Sure, theres AI solutions like “motion” and “reclaimAI”. But they focus mainly on calendars adjustments and not a sequence of tasks that needs to be done in orderly manner. 
+
+What do you think, do i miss any apps doing the same thing ? ",
+1bguqcc,Stupid productivity hack that surprisingly works for me,scaramouche123,21,0.97,4,2024-03-17 16:18:48,https://www.reddit.com/r/ProductivityApps/comments/1bguqcc/stupid_productivity_hack_that_surprisingly_works/,https://www.reddit.com/r/ProductivityApps/comments/1bguqcc/stupid_productivity_hack_that_surprisingly_works/,True,"Well, first to be able to do this, I needed an app to block me from Instagram because I kept opening it. I am using [Lemio](https://apps.apple.com/tr/app/lemio-dopamine-phone-detox/id1632480971) app. That has been working me pretty well. There has been apps that I have deleted because I got annoyed but I like this one.
+
+So, came across this method in a neuroscience podcast and could not believe that something so simple can fix my procrastination problem, but hey, it actually works:
+
+wall-staring
+
+u open whatever u need to work on, then u literally just stare at the wall for a few minutes
+
+It breaks procrastination & when you turn around your brain is so starved for non-boredom, it's more willing to work.
+
+You will be desperately kissing that “uggly frog” of a task that you have been running away from before haha.
+
+Try it and if it worked for you too, then please tell me below
+
+I am so curious whether this also works for other people or whether it’s just my brain ;)",App
+1bes423,"I built tetr, an app all about texting yourself - from notes to reminders and journaling.",gageeked,22,0.96,13,2024-03-14 23:55:02,https://www.reddit.com/r/ProductivityApps/comments/1bes423/i_built_tetr_an_app_all_about_texting_yourself/,https://tetr.app/get,False,,
+1bbaay0," Created an app to store all your Projects, To-Do Lists and Notes",vercluka,22,0.96,21,2024-03-10 18:56:18,https://www.reddit.com/r/ProductivityApps/comments/1bbaay0/created_an_app_to_store_all_your_projects_todo/,https://www.reddit.com/r/ProductivityApps/comments/1bbaay0/created_an_app_to_store_all_your_projects_todo/,True,"For a while now I wanted to develop an app that would be a productivity center in my life.
+
+It has been 2 years in the making and it is finally done, so if anybody wants to try it I would be very grateful :)
+
+https://apps.apple.com/app/id1669330175
+
+Oh and it is totally free!",App
+1b0qhwf,"Amie, NotionCal/Cron, Sunsama, Ellie Planner... what am I missing about these systems?",eastmpman,23,0.97,51,2024-02-27 01:08:06,https://www.reddit.com/r/ProductivityApps/comments/1b0qhwf/amie_notioncalcron_sunsama_ellie_planner_what_am/,https://www.reddit.com/r/ProductivityApps/comments/1b0qhwf/amie_notioncalcron_sunsama_ellie_planner_what_am/,True,"Hi everyone.  I've been demoing several of these calendar apps for weeks now.  I can kind of see the paradigm for Sunsama and Ellie being a mash up of daily tasks and timeblocking with your actual (non-task cluttered) calendar, but what the heck am I missing about Notion Calendar / Cron, and Amie?  Amie, to me, feels like a feature incomplete basic calendar app at best, yet I see a ton of people championing it like its somehow changed their whole productivity routine/workflow.
+
+Not throwing shade here, I want to understand what the killer feature is in these systems, I just can't see it and would love some insight as to what sold you on moving over from in-built app (like Apple Calendar, Apple Reminders, their Windows counterparts, etc.)",
+1hurd45,I struggle with time management. So I built this.,Koolwizaheh,20,0.92,15,2025-01-06 10:31:05,https://www.reddit.com/r/ProductivityApps/comments/1hurd45/i_struggle_with_time_management_so_i_built_this/,https://www.reddit.com/r/ProductivityApps/comments/1hurd45/i_struggle_with_time_management_so_i_built_this/,True,"
+
+Hey all!
+
+My name is Tristan. Something I've always struggled with was time management. I often felt overwhelmed by the sheer amount of things I needed to do. This struggle led me to try and build something to help. Thus, over the past few months, I've been working on an AI-powered task decomposition app called Timewise AI. 
+
+Timewise AI uses AI to break down projects into smaller, more manageable steps. My aim is to help everyone, myself included, succeed with time management.
+
+I'm currently launching a beta version of the app and would appreciate honest feedback for those interested.
+
+You can check it out here: [https://www.timewiseai.app/](https://www.timewiseai.app/)
+
+I'm particularly interested in hearing about:
+
+\*   What are your biggest time management hurdles?
+
+\*   Do you find the AI-powered task breakdown feature useful?
+
+\*   What features do you think are most valuable in a productivity app?
+
+I'm eager to learn and improve, so any and all feedback would be amazing. Thanks for your feedback!",
+1fjxwvz,Yep I have a problem 😂 ,Over-Wall-4080,21,0.96,12,2024-09-18 22:33:15,https://www.reddit.com/r/ProductivityApps/comments/1fjxwvz/yep_i_have_a_problem/,https://i.redd.it/rvrnbeo5nlpd1.png,False,,
+1e4l8fn,Give me BRUTALLY honest feedback on my first app,UnderstandingSad9514,21,0.91,20,2024-07-16 15:58:18,https://www.reddit.com/r/ProductivityApps/comments/1e4l8fn/give_me_brutally_honest_feedback_on_my_first_app/,https://v.redd.it/8cim92xbyucd1,False,,
+1dqz9vt,FlowTunes - Free AI-generated music for focus app,mitchcrowe,25,0.9,28,2024-06-29 06:33:40,https://www.reddit.com/r/ProductivityApps/comments/1dqz9vt/flowtunes_free_aigenerated_music_for_focus_app/,https://www.flowtunes.app,False,,App
+1cmme0l,I’ve had it with ToDoist,Suggestion_Artistic,21,1.0,32,2024-05-08 02:23:24,https://www.reddit.com/r/ProductivityApps/comments/1cmme0l/ive_had_it_with_todoist/,https://www.reddit.com/r/ProductivityApps/comments/1cmme0l/ive_had_it_with_todoist/,True,"The bugs are endless. I’m wasting hours of my life searching for work-arounds to make my “productivity” app function. I’m over it. Looking for suggestions for alternatives. I’m an attorney. In ToDoist, I treat each case or client matter as a “project,” with court dates and deadlines treated as “tasks.” Everything I do is deadline driven. I sync with Gmail/Google calendar and with Outlook for my email. I would appreciate any recommendations. Thanks. ",
+1c8szoc,Introducing WallHabit: get rid of bad habits in just a few clicks,WallHabit,23,0.97,32,2024-04-20 21:11:48,https://www.reddit.com/r/ProductivityApps/comments/1c8szoc/introducing_wallhabit_get_rid_of_bad_habits_in/,https://www.reddit.com/r/ProductivityApps/comments/1c8szoc/introducing_wallhabit_get_rid_of_bad_habits_in/,True,"Hey there,  
+
+
+I'm excited to share WallHabit with you – a tool that helps curb mindless scrolling and distractions on your phone.  
+
+
+Here's the deal: WallHabit makes you pause before opening apps with a customizable challenge. During the app's challenge, you'll ask yourself, ""Do I really need to use this app right now?"" It's a simple way to break the habit of mindless scrolling.  
+
+
+For instance, I personally use WallHabit to block both shorts and reels on my favorite social media apps. I've set up a challenge where to unlock the ""blocked"" app, I have to hold down the unlock button for a full minute without letting go. It's a small challenge, but it makes me stop and think before diving into endless scrolling.  
+
+
+And the best part? You set it up once and forget about it. No constant adjustments, even during phone reboots.  
+
+
+So if you're a student looking to stay focused during study sessions, or if you find yourself endlessly procrastinating on your phone, give WallHabit a try. It will definitely make a difference in your life.  
+
+
+WallHabit is available now on [Playstore](https://wallhabit.com/deu5)!",App
+1by517c,I hope everyone reading this becomes successful!,Brave_Cable_6951,23,0.99,3,2024-04-07 19:23:27,https://www.reddit.com/r/ProductivityApps/comments/1by517c/i_hope_everyone_reading_this_becomes_successful/,https://www.reddit.com/r/ProductivityApps/comments/1by517c/i_hope_everyone_reading_this_becomes_successful/,True,,
+1b8ex00,First Hundred - Build a single habit for 100 days,firsthundred,20,0.96,11,2024-03-07 05:01:49,https://www.reddit.com/r/ProductivityApps/comments/1b8ex00/first_hundred_build_a_single_habit_for_100_days/,https://i.redd.it/jbatr0irtsmc1.jpeg,False,,App
+1hbvp6s,Tinder for Tasks! Need your feedback,taskhunter,23,1.0,38,2024-12-11 20:45:23,https://www.reddit.com/r/ProductivityApps/comments/1hbvp6s/tinder_for_tasks_need_your_feedback/,https://www.reddit.com/r/ProductivityApps/comments/1hbvp6s/tinder_for_tasks_need_your_feedback/,True,"https://preview.redd.it/zlcbu9hx786e1.png?width=1440&format=png&auto=webp&s=909b5b6dc2023a70c3f7426e6985bfc15cf021de
+
+https://reddit.com/link/1hbvp6s/video/dg320av1j86e1/player
+
+**I’ve tried 50+ task management apps**, and none of them really clicked for me – so I made my own. Here’s why:
+
+I’m the kind of person who likes to jot down tasks as soon as they pop into my head – whether it’s for today or two months from now. The key is **capturing the idea quickly**.
+
+At the same time, I really dislike setting specific dates, reminders, or notifications for most tasks (unless it’s, say, a doctor’s appointment with a set time and place). Basically, I hate putting in extra effort just to configure task settings.
+
+In my ideal world, a task app would work like this:
+
+1. Open the app.
+2. Write down a task.
+3. Urgent? It goes to today’s list.
+4. Not urgent? It shows up when I’m ready to deal with it.
+
+Sounds great, right? The problem is, no app can guess when you’ll feel like tackling that random task you added weeks ago.
+
+That’s when I had this idea: **combine swipe mechanics (like Tinder) with a task manager**.
+
+Instead of planning out every task the moment you write it down, you open the app whenever it’s convenient, and in just a couple of minutes (or even a few seconds), you can swipe through your tasks to quickly sort them into simple priorities:
+
+* **Do it now** (the task goes to today’s list)
+* **Do it this week** (the task will be suggested again during the week)
+* **Do it later** (the task will be suggested again at a later time)
+
+Over time, the app learns from your behavior and adjusts to surface the most relevant tasks when you’re ready to work on them. It’s simple on the outside but smart under the hood.
+
+**You capture ideas effortlessly and minimize the chance of forgetting things.**
+
+I won’t overload this post with the full roadmap, but I’d love to hear your thoughts on the core concept.
+
+Would you try an app like this? Any feedback would be super helpful!
+
+UPD: added links  
+\- The app is now in **Beta for Android**, and you can try it out here: [Android Beta](https://play.google.com/store/apps/details?id=com.lexleontiev.roadmapper).  
+\- If you’re on iOS, you can join the waitlist on the app's website: [iOS Waitlist](https://gogoalsapp.webflow.io/).",App
+1h1sgyw,What's your productivity system (and most importantly your workflow),julesvbrtln,22,0.92,27,2024-11-28 15:12:51,https://www.reddit.com/r/ProductivityApps/comments/1h1sgyw/whats_your_productivity_system_and_most/,https://www.reddit.com/r/ProductivityApps/comments/1h1sgyw/whats_your_productivity_system_and_most/,True,I have always been curious about discovering what tools and systems people are using. What is your workflow ?,
+1gvyzdh,"Hot take: ""task management"" shouldn't be a time-consuming task in itself ",thrillhousecycling,20,1.0,3,2024-11-21 01:42:47,https://www.reddit.com/r/ProductivityApps/comments/1gvyzdh/hot_take_task_management_shouldnt_be_a/,https://i.redd.it/evob31fe642e1.jpeg,False,,
+1gurhjq,Simplest Task Management App?,QriousMango,20,0.95,50,2024-11-19 12:35:20,https://www.reddit.com/r/ProductivityApps/comments/1gurhjq/simplest_task_management_app/,https://www.reddit.com/r/ProductivityApps/comments/1gurhjq/simplest_task_management_app/,True,"Hi everyone :)
+
+I wanted to ask the community if anyone feels overwhelmed by task management apps out there like me.
+
+**Problem for me**
+
+1. Too many features that distract me - Priority, comments, due dates, reminders, etc...
+
+2. I personally have hard time finishing tasks that I plan for mid - long terms (i.e. week - month long tasks)
+
+
+
+So, I was wondering if there is any app (preferably web-based) out there that will help me to focus on tasks -  fast and simple.
+
+For example, if I decide to design the top navigation bar on a website, these are example tasks:
+
+*  Pick the color of the navigation bar
+*  Pick the font of the text in the navigation bar
+*  Pick the icons for light/dark theme mode
+*  Decide the size of the navigation bar
+
+I don't want to complicate the things and get it done that I need to get done.
+
+  
+I'd love to know what tools that the community's using. If there is nothing like it, would you like to have one?",
+1dpehwl,What apps do you use in your day job?  ,Soggy-Cash592,22,0.96,41,2024-06-27 06:18:51,https://www.reddit.com/r/ProductivityApps/comments/1dpehwl/what_apps_do_you_use_in_your_day_job/,https://www.reddit.com/r/ProductivityApps/comments/1dpehwl/what_apps_do_you_use_in_your_day_job/,True,Like said above I feel like most apps for mobile are for personal use ,
+1hwo5zo,What are the most innovative note taking apps?,None,18,0.83,64,2025-01-08 21:58:14,https://www.reddit.com/r/ProductivityApps/comments/1hwo5zo/what_are_the_most_innovative_note_taking_apps/,https://www.reddit.com/r/ProductivityApps/comments/1hwo5zo/what_are_the_most_innovative_note_taking_apps/,True,"Apart from Notion and Obsidian, is there any interesting tool that I should try out?",
+1htf4ux,"Running out of space in my head, which apps can I use for short, medium, long term planning?",AUHM850i,19,0.89,23,2025-01-04 19:40:09,https://www.reddit.com/r/ProductivityApps/comments/1htf4ux/running_out_of_space_in_my_head_which_apps_can_i/,https://www.reddit.com/r/ProductivityApps/comments/1htf4ux/running_out_of_space_in_my_head_which_apps_can_i/,True,"My life is quite busy:
+
+* I'm married, father of 2 small kids.
+* I have 2 citizenships, kids have 3.
+* I own properties in several countries.
+* I have >10 bank accounts, spread across 4 continents.
+* I have a full time job as an executive.
+* I'm trying to keep build up my career in my day-job.
+* I have 3 business on the side in different sectors & countries.
+* I am writing & publishing technical papers.
+
+I'm running out of space in my brain so I am always writing (by hand, on paper) but I was wondering if there is a better way to manage:
+
+* My short/medium/long term goals/wishes
+* Subtasks for those goals/wishes
+* Progress on those subtasks
+
+Any apps/platforms that y'all recommend?",
+1hfrey0,I made “ChatGPT Voice Mode” for your Apple Watch!,egocentric-video,19,1.0,41,2024-12-17 01:05:14,https://www.reddit.com/r/ProductivityApps/comments/1hfrey0/i_made_chatgpt_voice_mode_for_your_apple_watch/,https://i.redd.it/2tgv760dj97e1.jpeg,False,,App
+1hfe827,What Makes You Pay for Productivity Apps?,kulhariajay,18,0.83,51,2024-12-16 13:22:43,https://www.reddit.com/r/ProductivityApps/comments/1hfe827/what_makes_you_pay_for_productivity_apps/,https://www.reddit.com/r/ProductivityApps/comments/1hfe827/what_makes_you_pay_for_productivity_apps/,True,"Hey everyone,
+
+I’m curious, what features or experiences make you willing to *pay* for a productivity app?
+
+I’ve been thinking a lot about what *clicks* for users. Is it the design, ease of use, features like time-blocking or habit tracking, or something else?
+
+Also, what are your absolute *must-haves*? For me, simplicity and having all my tasks in one place have always been important.
+
+I would love to hear your thoughts, What gets you to subscribe?",Guide
+1h6jkql,How a funny bet with my bff turned into a productivity hack,Capable-Staff-5675,19,0.91,7,2024-12-04 21:32:49,https://www.reddit.com/r/ProductivityApps/comments/1h6jkql/how_a_funny_bet_with_my_bff_turned_into_a/,https://www.reddit.com/r/ProductivityApps/comments/1h6jkql/how_a_funny_bet_with_my_bff_turned_into_a/,True,"So..just wanted to share a little story that might sound familiar if you’re someone who struggles to stay productive. I’ve always had a tough time focusing—like, constantly distracted by my own thoughts (anyone else find themselves making up fake scenarios mid-task?) and also by everything around me. Noisy neighbours, cluttered desks, random notifications—it’s like the universe has a personal vendetta against my to-do list.
+
+The worst part? I’d start something and *then*… just walk off to find food in my kitchen. Like, I’d literally forget what I was doing in the middle of it.
+
+Lucky for me, I have a best friend who’s just as distracted as I am. We joke that we’re both terrible at being adults, lol. So, one day, she’s venting about how she *really* wants to wake up early and get some studying done. Being the **awesome** friend I am, I challenged, “Bet you won’t. Send me $20 if you’re serious.”
+
+Without hesitation, she sends me $20 (like, why didn’t I try this sooner?!). The deal was simple: if she actually woke up early, I’d send it back. The next morning, she nailed it, so I transferred it back… well, half of it. 😂
+
+I told her, “If you finish your revision today, you’ll get the rest back.” And you know what? She actually did, so I sent her the remaining amount *plus* an extra $2, and told her to grab a vanilla cone as a reward. We laughed so much about it, but somehow, this silly little bet worked wonders.
+
+What started as a random joke turned into a regular thing for us. Any time we had something we *really* needed to get done, we’d put some money on the line. It was like we’d unlocked some cheat code for staying focused.
+
+
+
+I’m curious, does this sound super weird to anyone else? Or genius? 🤷‍♀️ How would this even work in a bigger group setting? Like, imagine if we all had this system where we pushed each other to meet goals. Would it be chaos? Would it work? 
+
+this little idea sparked something in me. I started thinking, what if we could take this concept and make it more accessible for others? But for now, it’s mainly just something my best friend and I do to keep each other in check. 
+
+  
+I’m genuinely curious to hear what you guys think about this approach to accountability and productivity.",Guide
+1h2fe8c,Hate that I got sick…,ShellzGota32,19,0.91,17,2024-11-29 11:45:35,https://www.reddit.com/r/ProductivityApps/comments/1h2fe8c/hate_that_i_got_sick/,https://i.redd.it/kkc0of989s3e1.jpeg,False,,App
+1gn6cur,Built this because I hated manually creating calendar events from messages and emails,Rurouni-dev-11,18,0.96,9,2024-11-09 14:50:08,https://www.reddit.com/r/ProductivityApps/comments/1gn6cur/built_this_because_i_hated_manually_creating/,https://v.redd.it/2kkt4f2wfuzd1,False,,App
+1g4fxd0,Still looking for my perfect calendar app,Salty-Ear6484,18,0.96,27,2024-10-16 00:49:48,https://www.reddit.com/r/ProductivityApps/comments/1g4fxd0/still_looking_for_my_perfect_calendar_app/,https://www.reddit.com/r/ProductivityApps/comments/1g4fxd0/still_looking_for_my_perfect_calendar_app/,True,"I’ve been looking for the perfect calendar app for me. I’m a student and I work a flexible schedule, so I need something that will adapt. I’m currently using Amie, and I like TickTick but it’s kind of clunky. Also considering FlowSavvy. What do you all recommend?
+
+Bonus points if it has these:
+Windows and iOS (iPhone and iPad)
+Ability to change multiple items times
+Notifications
+Widget for iPhone 
+
+List of apps I’ve tried:
+Amie
+FlowSavvy
+TickTick
+Ellie
+Motion
+Akiflow
+Reclaim
+SkedPal ",
+1e0v0as,A digital companion that cares about your goals as much as you do.,JL-Engineer,20,0.86,14,2024-07-11 23:18:15,https://www.reddit.com/r/ProductivityApps/comments/1e0v0as/a_digital_companion_that_cares_about_your_goals/,https://i.redd.it/xx9731j7gxbd1.png,False,,App
+1dj0ve4,All-In-One productivity apps (specially free)?,None,19,0.89,30,2024-06-19 02:08:05,https://www.reddit.com/r/ProductivityApps/comments/1dj0ve4/allinone_productivity_apps_specially_free/,https://www.reddit.com/r/ProductivityApps/comments/1dj0ve4/allinone_productivity_apps_specially_free/,True,"I'm tired of using one app per area: events, appointments, tasks, projects, attachments... For them I've been jumping from Google (Calendar, Tasks, Keep, Drive) to Apple (Calendar, Reminders, Notes, iCloud) and vice versa.
+
+What I want is an app that:
+
+* Has an inbox where I can drop any file there, like PDF, docx, audio, video, etc, and not just images or text.
+* Can attach those files within notes.
+* Can create tasks lists, where I can drag the order of them.
+* Can create reminders associated to the notes.
+* Has a Calendar view with the tasks and reminders.
+
+The closest app is Apple Notes, but it lacks ""dated notes"" or reminders. The other is Google Keep, but I can't attach files besides images.
+
+My goal is to use only one app for my personal organization. Is there such an app?
+
+EDIT: I found what I was looking for in a another post and I wrote a comment about it:
+
+>I've been jumping from Google apps, to Apple Apps, to Microsoft apps, to third-party tools, but in the end I always liked the Google ecosystem better.
+
+>The problem was that the information was fragmented in several apps: Calendar, Tasks, Keep, Drive... In itself, what I needed most was a place that would serve as a ""global inbox.""
+
+>Keep was close, but it didn't allow me to attach files other than images, plus reminders weren't visible in Calendar.
+
+>Drive would allow me any file, but for quick short notes, creating a doc file is too much.
+
+>Tasks doesn't allow any attachments apart from images.
+
+>But I never thought of using **Google Chat**...
+
+>Now I've been using your workflow. I created a space per project and named one as Inbox, where I send all the files, notes, urls I found. So when I do my daily/weekly review, I move the files and notes to their respective project. If it doesn't have a project assigned, it stays there until it is time to use it in the next brainstorm.
+
+>I no longer need a task manager, because I use Inbox for tasks without projects. The only thing I'm missing is assigning emails to tasks, but since I do it very little, the thing I do is copy the email url into a task. I also like that the task can be linked to a chat message, so I can give them context.
+
+>About the Inbox:
+
+>It gives me time context, because it points to the day and time it was saved and stays in chronological order even if I edit it.
+
+>2) I use threads to group by topic and reactions to mark as done or important.
+
+>3) I can attach virtually anything, from PDFs to files in my Drive, including events and tasks.
+
+>4) It has a tab dedicated to attachments and I use the task section (inbox space) for quick one-off tasks that aren't projects, but rather miscellaneous.
+
+>5) I don't need an additional account (like ticktick or evernote), it's free and I can open it on any device.
+
+>To know what I have to do, I assign myself and set a date for tomorrow (because I do the review the night before). As it's integrated with the other Google Apps, I can review them in Calendar or Tasks if I want, but I know Google Chat would be the center of my workflow (Capture > Action > Archive).",Request
+1i9nhm1,In search of an app where I can schedule recurring tasks from completion date,lifeblunderer,20,1.0,23,2025-01-25 19:29:01,https://www.reddit.com/r/ProductivityApps/comments/1i9nhm1/in_search_of_an_app_where_i_can_schedule/,https://www.reddit.com/r/ProductivityApps/comments/1i9nhm1/in_search_of_an_app_where_i_can_schedule/,True,"I have a task I want to do once a month. For example, vacuuming and I wanted to repeat every month from the date of completion, not from the date. I created the task. I’ve noticed most apps do not help with this model. Is there one people recommend?",
+1i6x0na,What’s Your Biggest Struggle with Note-Taking?,girishsk,18,0.95,34,2025-01-22 05:13:59,https://www.reddit.com/r/ProductivityApps/comments/1i6x0na/whats_your_biggest_struggle_with_notetaking/,https://www.reddit.com/r/ProductivityApps/comments/1i6x0na/whats_your_biggest_struggle_with_notetaking/,True,"As the question suggests whats the biggest struggle in note-taking
+
+Virtual and also in person",
+1hxlwcj,Minimalistic tool to help with self-discipline,vrppaul,19,0.91,1,2025-01-10 01:37:46,https://www.reddit.com/r/ProductivityApps/comments/1hxlwcj/minimalistic_tool_to_help_with_selfdiscipline/,https://i.redd.it/tllljrd1z0ce1.png,False,,
+1h7ks9c,Twos PALs: Lists that do things for you,twosballer,19,0.95,7,2024-12-06 03:15:24,https://www.reddit.com/r/ProductivityApps/comments/1h7ks9c/twos_pals_lists_that_do_things_for_you/,https://www.reddit.com/r/ProductivityApps/comments/1h7ks9c/twos_pals_lists_that_do_things_for_you/,True,"Hi y'all, I build an all-in-one productivity app (notes, reminders, to-dos, calendar, journal) called [Twos](https://www.twosapp.com) and we just released a new AI integration we call PALs (personal active lists) or lists that do things for you. It was covered today in [The Verge](https://www.theverge.com/2024/12/5/24313672/twos-app-tasks-notes-ai) and [TechCrunch](https://techcrunch.com/2024/12/05/twos-is-a-to-do-app-that-uses-ai-to-suggest-actions-to-complete-your-tasks/). We're limiting access to your early adopters until January, but I made a code for the reddit community so if you'd like to try out the first version of PALs you can use the access code ""Reddit"" at [https://www.TwosApp.com/pals](https://www.TwosApp.com/pals). We hope it helps you live a more organized, productive, and memorable life through writing more \*things\* down. Let me know if you have any questions. Here twos help! ✌️ ",
+1h4ipnx,"I made a gamified task manager because regular todo-apps are boring
+",Relevant_Bird_7347,18,0.88,3,2024-12-02 06:28:04,https://www.reddit.com/r/ProductivityApps/comments/1h4ipnx/i_made_a_gamified_task_manager_because_regular/,https://www.reddit.com/r/ProductivityApps/comments/1h4ipnx/i_made_a_gamified_task_manager_because_regular/,True,"Check it out: [https://smart-listapp.vercel.app/](https://smart-listapp.vercel.app/)
+
+**Key Features:**
+
+* XP-based task/project completion - harder tasks earn more points.
+* Add projects with subtasks
+* Dynamic leveling system with milestone notifications,  streak tracking & badges
+* Bonus XP/penalty applied for early completion, overdue tasks...etc 
+* Global leaderboard for competitive motivation 
+* Cross-device synchronization (Data persists across devices). 
+* Guest users (data saved to local storage) and authenticated users (allows data sync)
+* Analytics & XP Progression shown through charts (only for authenticated users)
+
+**Integrations (only for authenticated users)**
+
+* Todoist
+* TickTick",
+1ghd9rr,A collection of productivity apps,TechTok_Newsletter,19,0.81,14,2024-11-02 00:39:18,https://www.reddit.com/r/ProductivityApps/comments/1ghd9rr/a_collection_of_productivity_apps/,https://www.reddit.com/r/ProductivityApps/comments/1ghd9rr/a_collection_of_productivity_apps/,True,"Distractions take 23 minutes and 15 seconds away from tasks ([UC Irvine study](https://lifehacker.com/how-long-it-takes-to-get-back-on-track-after-a-distract-1720708353)), adding to stress and burnout. To help everyone keep their sanity, here's some apps: 
+
+
+
+[TickTick](https://ticktick.com/?language=en_US): Divide and Conquer. Breakdown overwhelming projects into bite-sized chunks with clear deadlines, so they feel manageable and less intimidating.
+
+[Focus Keeper](https://focuskeeper.co/): Pomodoro timer. Customize timers and white noise to create the perfect focus environment for your brain. Block out distractions and unleash your inner productivity beast!
+
+[Freedom](https://freedom.to/): Block distractions. You can temporarily block websites and apps.
+
+[Focumon](https://www.focumon.com/): Gamified Pomodoro. Turn tasks into quests and train POcKEt MONsters while you focus (not affiliated with Nintendo)
+
+Amazing workspaces with free tiers and AI help:
+
+[Notion](https://www.notion.so/): Note-taking, project management, and task organization all-in-one. Supports turning tables into databases,  assigning tasks, and calendars.
+
+[Miro](https://miro.com/): Visual collaboration, like a whiteboard. Great for brainstorming, and agile workflows.
+
+
+
+Thought this sub may like this type of post. I Found them while curating for my newsletter from the 'most upvoted of the day' at Product Hunt. If you'd like to check trending products too, I built a website for that-- they're on the 'P' circle at [techtok.today](https://techtok.today/?utm_src=reddit_productivityApps_0).",
+1f742uw,I don't care how fast you built your whatever,FunctionFunk,17,0.88,2,2024-09-02 16:38:08,https://www.reddit.com/r/ProductivityApps/comments/1f742uw/i_dont_care_how_fast_you_built_your_whatever/,https://www.reddit.com/r/ProductivityApps/comments/1f742uw/i_dont_care_how_fast_you_built_your_whatever/,True,Stop glorifying speed over quality and success. ,
+1dsvb79,A REMINDER ,arifhfahimm,18,0.95,0,2024-07-01 20:38:14,https://www.reddit.com/r/ProductivityApps/comments/1dsvb79/a_reminder/,https://i.redd.it/53n8ev7max9d1.jpeg,False,,
+1czf65s,I've rage-quit the Pomodoro technique multiple times. Here's what finally worked for me.,samayash,18,0.91,5,2024-05-24 13:00:32,https://www.reddit.com/r/ProductivityApps/comments/1czf65s/ive_ragequit_the_pomodoro_technique_multiple/,https://www.reddit.com/r/ProductivityApps/comments/1czf65s/ive_ragequit_the_pomodoro_technique_multiple/,True,"I've lost count of how many times I've tried and ditched the Pomodoro technique. I either couldn't focus for the full 25 minutes, or I'd be in a state of flow and the timer would rudely yank me out of it. It was frustrating, and I started to think the method just wasn't for me.
+
+But then I realized - one size doesn't fit all when it comes to productivity techniques! So, I decided to experiment with some variations that were better suited to my working style and tasks:
+
+1 - The 50/10 Pomodoro: 50min work + 10min break. This one's perfect when I need to really dive deep into complex tasks like coding a new feature or strategizing for a big project. The longer sessions help me maintain flow, while the 10-minute break still gives my mind a chance to recharge.
+
+2- The Mini Pomodoro (15/5): 15min work + 5min break. When I'm struggling with motivation or facing a simple task, these bite-sized sessions make it way easier to get started. The frequent breaks keep me feeling fresh and prevent burnout. It's also great for knocking out small admin tasks or reviewing code or content in manageable chunks.
+
+3- The Progressive Pomodoro: Start small with a 15-minute session, then gradually increase to 20, 25, 30min. This one's all about training your focus muscle over time. It was super helpful initially when I started using the Pomodoro technique. By chipping away with progressively longer sessions, it can help you ease into the work without getting overwhelmed. *I now use the Sunsama app to run my Pomodoro so I don't rely on my phone to run 25-min timers and get distracted.*
+
+&#x200B;
+
+https://preview.redd.it/jr8ft3cbub2d1.png?width=1920&format=png&auto=webp&s=f103626576a7af9adea8cb6c83fc142463990cdc
+
+The key is being flexible and adapting your Pomodoro sessions to the task at hand, your energy levels, and your personal preferences.
+
+Have you tried any of these Pomodoro variations before? What other tweaks to the technique have worked well for you?",
+1ci2o2h,Best AI task manager/calendar,Phixstery,19,1.0,54,2024-05-02 06:28:08,https://www.reddit.com/r/ProductivityApps/comments/1ci2o2h/best_ai_task_managercalendar/,https://www.reddit.com/r/ProductivityApps/comments/1ci2o2h/best_ai_task_managercalendar/,True,"Hi, 
+
+Android and Windows users looking for an AI task manager that can automatically schedule tasks in Google calendar that is intuitive and easy to use with a decent mobile app. 
+
+I've tried reclaim but was annoyed that it would automatically mark a task as complete after the scheduled time even though you hadn't done it yet. 
+
+I've also tried skedpal which was good but the mobile app isn't very functional and you have to manually update schedule every time a task is added.
+
+Not sure if anyone else has suggestions out there. 
+",App
+1bm5ka7,Developing a task manager app (with calendar integration in progress!),randomraphs,18,1.0,24,2024-03-24 04:28:17,https://www.reddit.com/r/ProductivityApps/comments/1bm5ka7/developing_a_task_manager_app_with_calendar/,https://www.reddit.com/r/ProductivityApps/comments/1bm5ka7/developing_a_task_manager_app_with_calendar/,True," Hey fam! I'm currently developing PawTask, a sleek and minimalistic task manager. The goal is to also have a calendar feature built in, allowing you to effortlessly manage your tasks right on the calendar, while also having some other functionalities and a pet buddy for you to customize!
+
+Here's the website for it: [www.pawtask.com](https://www.pawtask.com/)
+
+It's currently in beta for Apple devices (Mac and iPhone), and features are being implemented over time.
+
+Would love to hear your thoughts and feedback! (you can also submit it through TestFlight)",
+1huvs7u,📚✨Introducing  MyTubeNotes: A Smarter Way to Learn from YouTube—Thoughts?,Level_Camel_5108,16,0.91,16,2025-01-06 15:37:50,https://www.reddit.com/r/ProductivityApps/comments/1huvs7u/introducing_mytubenotes_a_smarter_way_to_learn/,https://i.redd.it/ybbxqhq5lcbe1.png,False,,
+1hpw6xa,"Hollow app inspired by Notion and Obsidian, Beta version is Out 🎉",MindSeho,17,1.0,14,2024-12-31 01:39:20,https://www.reddit.com/r/ProductivityApps/comments/1hpw6xa/hollow_app_inspired_by_notion_and_obsidian_beta/,https://www.reddit.com/gallery/1hpw6xa,False,,
+1hp5x5r,"My productivity platform, hours and hours of work for this little demo, enjoy!",Stephane_B,17,0.95,5,2024-12-30 02:39:56,https://www.reddit.com/r/ProductivityApps/comments/1hp5x5r/my_productivity_platform_hours_and_hours_of_work/,https://v.redd.it/vkwwhvf3su9e1,False,,App
+1hlb3u9,Routines apps,ruckk2,17,0.88,61,2024-12-24 16:14:42,https://www.reddit.com/r/ProductivityApps/comments/1hlb3u9/routines_apps/,https://www.reddit.com/r/ProductivityApps/comments/1hlb3u9/routines_apps/,True,"I just read a post that was criticizing the Fabulous app and it got me thinking. I’ve looked at a few apps to keep my routines on track, but I feel like they are very opinionated, too much on rails, and forcing you into a subscription to quickly. 
+
+I’ve had a quick look at:
+
+- Routinery
+- Habatica
+- Tiimo
+- Fabulous
+
+Are there any other apps worth looking into?
+
+
+Ps. I’m interested in apps that help you in the moment, not habit trackers.",
+1gfihgf,What if you had a guardian controlling your Instagram access?,Human_Ad_6317,16,0.87,12,2024-10-30 14:57:46,https://www.reddit.com/r/ProductivityApps/comments/1gfihgf/what_if_you_had_a_guardian_controlling_your/,https://i.redd.it/ma64fyg64vxd1.jpeg,False,,
+1g242mp,I made a tool for copy/pasting your Google Calendar availability in plain text!,TheGracelessGhost,16,0.95,3,2024-10-12 22:06:17,https://www.reddit.com/r/ProductivityApps/comments/1g242mp/i_made_a_tool_for_copypasting_your_google/,https://i.redd.it/j7b7doy7scud1.jpeg,False,,App
+1fus4js,"My dirty secret of productivity is just... starting over every week, anyone else do this?",erjs,16,0.91,6,2024-10-03 03:21:15,https://www.reddit.com/r/ProductivityApps/comments/1fus4js/my_dirty_secret_of_productivity_is_just_starting/,https://www.reddit.com/r/ProductivityApps/comments/1fus4js/my_dirty_secret_of_productivity_is_just_starting/,True,"My most effective productivity ""App"" is just a new file.
+
+
+
+I start a new (Markdown formatted) file every Monday...
+
+
+
+... and I leave everything from last week behind.
+
+It got annoying making the file each week, so—
+
+I made a super simple (and free) website to do it.
+
+Someone else might find this useful (hopefully), so I'm putting it here.
+
+[https://carpeweekem.com/](https://carpeweekem.com/)
+
+Thoughts?",App
+1fri0w9,I made an app where you can have Productivity Competitions with your friends!,shiatra,17,0.96,16,2024-09-28 21:54:07,https://www.reddit.com/r/ProductivityApps/comments/1fri0w9/i_made_an_app_where_you_can_have_productivity/,https://i.redd.it/kkdy3so9tkrd1.jpeg,False,,App
+1fje2lx,I just need a basic to-do list app,matcha_goblin,18,0.95,47,2024-09-18 04:46:27,https://www.reddit.com/r/ProductivityApps/comments/1fje2lx/i_just_need_a_basic_todo_list_app/,https://www.reddit.com/r/ProductivityApps/comments/1fje2lx/i_just_need_a_basic_todo_list_app/,True,"Edit: For anyone wondering, I ended up using the free version of TickTick. I'm pretty happy with it so far. Thanks for all the suggestions. 😊
+
+I'm a college student, and I need a to-do list or task management app to keep track of assignments. I am happy with Google calendar for tracking classes and other events, but Google tasks just isn't quite good enough. I only have a few features I need in an app:
+
+- Must be able to sort tasks by date, with the soonest due dates at the top
+
+- Must be able to put tasks into different lists/categories/tags/whatever so that I can look at the tasks related to one specific class, but also needs to be able to show me all tasks, regardless of which class they're for (this is the thing that Google tasks cannot do). Plenty of custom lists/categories must be allowed (I've seen some apps that restrict you to only 3 or something, which wouldn't be enough).
+
+- Not a subscription. I'm okay with a one-time payment within reason, but a subscription seems too much trouble.
+
+- Needs to work on my android phone
+
+Any advice on which app I should get? I really don't care about the features that most reviews keep talking about (notifications when tasks are due, syncing across devices, collaboration between users, calendar integration, note taking, etc.), so I can't seem to make sense of which apps are going to meet my (apparently unusual?) needs. Any suggestions would be greatly appreciated! 
+ 
+
+",Request
+1f6ekfi,Does anyone know of a good productivity app where i can track my habits and organize them into routines?,cl_anth_,17,0.96,27,2024-09-01 19:03:48,https://www.reddit.com/r/ProductivityApps/comments/1f6ekfi/does_anyone_know_of_a_good_productivity_app_where/,https://www.reddit.com/r/ProductivityApps/comments/1f6ekfi/does_anyone_know_of_a_good_productivity_app_where/,True,"I used to love loop habits cause it was a simple app and even though i couldnt organize my habits into separate routines inside the app, i could use the checkmark widget and have my habits for each routine together. After i updated my phone i couldn't select more than 1 habit for the checkmark widget.
+Is there an app for what im looking for that is either free or a one time purchase?",
+1exdkl3,Does anyone know which app this is ?,Any-Hunt-9817,17,0.95,13,2024-08-21 07:25:45,https://www.reddit.com/r/ProductivityApps/comments/1exdkl3/does_anyone_know_which_app_this_is/,https://i.redd.it/3rbda60qbxjd1.jpeg,False,,
+1eetmb0,Superhappy: an app to limit screentime using AI,Luna_doodle,21,1.0,19,2024-07-29 13:05:51,https://www.reddit.com/r/ProductivityApps/comments/1eetmb0/superhappy_an_app_to_limit_screentime_using_ai/,https://www.reddit.com/r/ProductivityApps/comments/1eetmb0/superhappy_an_app_to_limit_screentime_using_ai/,True,"This app is absolutely incredible. I am just using the free version so it blocks one app. The plus version blocks any and also has other features. Unlike other apps that you can just press ""ignore"" on the reminder- this one basically makes you convince the AI, and yourself, that you should be on instagram/youtube/snapchat/etc. its cut my screentime down SIGNIFICANTLY even just with only youtube blocked and has made me way more cognizant of my scrolling habits in general. Id totally check it out. ",App
+1edjpgn,Digital Minimalism: The Power of One App to Rule Them All,yelkamel,17,0.78,10,2024-07-27 21:30:58,https://www.reddit.com/r/ProductivityApps/comments/1edjpgn/digital_minimalism_the_power_of_one_app_to_rule/,https://www.reddit.com/r/ProductivityApps/comments/1edjpgn/digital_minimalism_the_power_of_one_app_to_rule/,True,"In our quest to declutter not just our physical spaces but also our digital lives, I've had an epiphany I wanted to share: the beauty of using one app to manage all productivity aspects—todo's, habits, routines, and focus times. Let's dive into why this could be a game-changer for us.
+
+📱 Single App Advantage: Imagine having one app that seamlessly integrates all your productivity needs. No more app-switching, no more scattered data. It's about streamlining and simplifying.
+
+🧠 Cognitive Load: Each additional app demands attention and decision-making. ""Which app do I open for my habits? Where did I list my todos?"" This mental juggling is what I call 'fake productivity'. It feels busy, but it's just busywork.
+
+💡 Focus Conservation: With a unified app, we conserve the mental energy that would otherwise be spent on setting up and managing multiple apps. That energy can be redirected to actual productive work.
+
+🔄 Routine Reinforcement: When everything is in one place, checking off tasks becomes part of a fluid routine rather than a fragmented process. This reinforces consistency and habit formation.
+
+🚀 Optimization Over Features: It's not about having the most features, it's about having the right ones. A well-designed, all-in-one app can offer more value through its optimization than a dozen half-used apps ever could.
+
+In light of this, I created BeeDone. I wanted something that embraced digital minimalism, where AI isn't just a buzzword but a tool to genuinely engage and motivate. BeeDone is an all-in-one productivity app designed to manage your todo's, habits, routines, and focus times. The AI engagement is the cherry on top, helping to keep the experience fresh and personalized.
+
+Now, I'm curious—how do you all manage your digital productivity tools? Have you embraced digital minimalism in this area of your life, and if so, how has it impacted your productivity?",App
+1e7x9bc,How do you keep yourself motivated to use a Task App?,Snoo_44180,18,1.0,28,2024-07-20 20:15:08,https://www.reddit.com/r/ProductivityApps/comments/1e7x9bc/how_do_you_keep_yourself_motivated_to_use_a_task/,https://www.reddit.com/r/ProductivityApps/comments/1e7x9bc/how_do_you_keep_yourself_motivated_to_use_a_task/,True,"I keep struggling to use tasking applications. My main issue is that I eventually just stop looking at them, so it doesn't matter how nicely I task out what I need to do it ends up being useless. Any tips for staying motivated or apps that help you with the problem? 
+
+For context, I am mostly referring to personal tasks and errands, so I don't really want a super heavy-duty solution. 
+
+&#x200B;
+
+Thanks",
+1dpmnhj,"Rethinking the ""one-app-does-it-all"" approach",None,18,0.95,6,2024-06-27 14:25:00,https://www.reddit.com/r/ProductivityApps/comments/1dpmnhj/rethinking_the_oneappdoesitall_approach/,https://www.reddit.com/r/ProductivityApps/comments/1dpmnhj/rethinking_the_oneappdoesitall_approach/,True,"Like many users here, I've spent years jumping from one app to another hoping to find the ideal solution for my needs. Starting with OneNote a decade ago, then evernote. Back in 2018 when I tried r/notion for the first time, I got so excited about the possibility of doing everything in one place and ever since I've been on the hunt for the ""perfect app"". I abandoned Notion some time ago because of its lack of offline access. I've tried a bunch of its competitors. I've also tried probably most other apps that are more focused like task managers (todoist, wunderlist, things3, reminders, ...),  note-taking, mind-maps, name it. Nothing ever clicks for me. I've narrowed it down to two issues:
+
+1. ""The one app that does it all"" - this fails for me, because:  
+- that app is usually worse at doing any single thing than apps that are dedicated to it  
+- it requires manual integration for features it does not offer  
+2. Using separate apps - this fails for me, because:  
+- requires me to duplicate a ton of information. I have all my coding projects organized in a folder ""projects"", but then when I use a task manager, I have to replicate the project structure within it. In my email, and my Zotero citation manager, and all these other apps I also need to create the same tagging structure, or folder structure, or collection structure, or whatever they use to organize information.  
+   - requires me to check too many places for ""actionable"" information - do I have notes that I need to review? Are there emails to respond to? Are there webpages I saved I want to read? Etc...
+
+Recently, I started using r/capacitiesapp and the object-based database approach really clicked for me, but I'm still running into similar friction points. What I really like about it, is that objects, like Notion's databases, allow me to put metadata around ""things"" and use that for organization and linking. It's approach to linking objects within the app and seeing backlinks is really handy. But, some familiar friction points come along:  
+   - The objects need to be saved within the app. I cannot have an object that is a random file in my computer or an email, etc.  
+   - as a young app, it UI is clunky and inconsistent and there are many things it won't let me do, that are much better handled by other apps
+
+Finally, I've been recently using r/HookmarkApp to link arbitrary files and \*deeplinks\* to objects in apps, which has been eyeopening as well. But lacking any structure within it aside from the links is not helping my adhd brain.
+
+## A way out?
+
+These experiences have made me wonder about what would be my ideal system. What would be an approach that takes the best of both world - the ability to use the best app for a particular job, while being able to coordinate information across all of them.
+
+I think what I would need is a hub app, like Notion or Capacities, that let's me build databases in which:  
+- objects/entries can be any file but also any object that has a unique deeplink in another app  
+- I can tag and organize in various ways these objects with whatever structure suits my workflow  
+- I can link these objects via mentions, just like I could in Capacities or Hookmark, either at a meta-level, or within the content of the objects. E.g. I am writing a word document and I want to mention/link to an email in the body of the text. So I will press a shortcut in which I just navigate to \`@emails/abcd/...\` in which I get autocomplete for items in my database (very similar to capacities, but works with any object on my mac).   
+- I will never have to use the app's (e.g. my email client, task manager, notes app) native tags or folders. Tagging will be external in this organizer app.   
+- for any such object stored in my database, I can see in a context menu all the metadata I've assigned to it externally - its database entry, links, tags, etc.
+
+How does that help? I imagine starting a new research project. I create a project entry XXX in my database app. I create my github repo and local files for coding and link them to the project database entry. I link some cheetsheets I have for this coding language, and a few zotero records for relevant research papers. A new things3 project gets created automatically for project XXX. I have some open issues on Github. I have some emails with colleagues that I need to respond to. I use this meta-app to tag relevant files as ""open"", ""needs review"", etc, whatever tagging system I have.
+
+Then at any point I can execute a query - ""items tagged 'open' for project XXX"" - I see my 2 github issues, an email I haven't responded to, a python script I'm working on, three papers I want to read, and a list of tasks I've noted. 
+
+I can assign reminders and due dates to any item in any app. Can drag and drop items to link them to other projects or to assign them to a different tag status. Changing a tag from open to closed is app-aware, so it marks my things3 task as done, it archives my article in Reader, it closes a github Issue...
+
+Just day-dreaming :)
+
+",
+1debr8b,Meet your loyal ADHD sidekick. Designed to help you focus on what matters.,Zer0-Fractal,16,0.91,1,2024-06-12 22:35:20,https://www.reddit.com/r/ProductivityApps/comments/1debr8b/meet_your_loyal_adhd_sidekick_designed_to_help/,https://i.redd.it/7prkf802a66d1.png,False,,App
+1d4dk6m,I made this day planner with analytics,shiatra,17,0.95,16,2024-05-31 01:55:02,https://www.reddit.com/r/ProductivityApps/comments/1d4dk6m/i_made_this_day_planner_with_analytics/,https://www.reddit.com/gallery/1d4dk6m,False,,App
+1d1l2vm,AI Journaling: mindsera or Rosebud?,brunchbb,21,0.92,74,2024-05-27 11:50:59,https://www.reddit.com/r/ProductivityApps/comments/1d1l2vm/ai_journaling_mindsera_or_rosebud/,https://www.reddit.com/r/ProductivityApps/comments/1d1l2vm/ai_journaling_mindsera_or_rosebud/,True,"I've narrowed down my options to these two apps and would love to hear about your personal experiences with either.
+
+Why do you prefer one over the other, or what makes the one you use stand out? I'm looking for an app that not only offers the freedom to journal but also provides insights and advice to help me course correct or cope better.",App
+1cyzmym,Building StockPe: Stock and Crypto learning mobile app game! ,donaltramp699,18,0.94,2,2024-05-23 23:47:01,https://www.reddit.com/r/ProductivityApps/comments/1cyzmym/building_stockpe_stock_and_crypto_learning_mobile/,https://www.reddit.com/r/ProductivityApps/comments/1cyzmym/building_stockpe_stock_and_crypto_learning_mobile/,True,"StockPe is a Stock and Crypto simulation game app with actual market data that helps you learn how to invest without losing a dime. 
+
+
+
+Master the market with these exciting features:
+
+* Learn crypto & stocks for free 
+* Track your virtual portfolio 
+* Play to test your skills 
+* Live Leaderboards 
+* 24/7 Support 
+
+
+
+We are on a mission to educate and empower finance enthusiasts worldwide. 
+
+
+
+Any support or feedback is super appreciated → [https://www.producthunt.com/posts/stockpe](https://www.producthunt.com/posts/stockpe) 
+
+
+
+Thanks a ton! ♥️ ",
+1co02ra,I built an app to help you schedule your task to calendar in seconds,whatinsidethebox,18,1.0,16,2024-05-09 21:01:34,https://www.reddit.com/r/ProductivityApps/comments/1co02ra/i_built_an_app_to_help_you_schedule_your_task_to/,https://www.reddit.com/r/ProductivityApps/comments/1co02ra/i_built_an_app_to_help_you_schedule_your_task_to/,True,"https://preview.redd.it/aovw3x3uelzc1.png?width=5448&format=png&auto=webp&s=5ea3a38e8762a570cd3b21a0f751900914a03270
+
+Hi, r/ProductivityApps
+
+After years of development, I’m excited to finally be able to share my app: Zesfy. The app is designed let you schedule your task by integrating them directly to calendar but more importantly you can do it in seconds. Here’s some key features of Zesfy:
+
+* **Task Progress:** Automatically update your progress based on subtasks completed
+* **Step:** Create step-by-step breakdown of the subtask
+* **Target:** Organize tasks with due date
+* **Session:** Insert multiple tasks to calendar event
+* **Space:** Filter event from specific sets of calendars
+
+If you’re interested feel free to download and test the app. I would love to get your feedback.
+
+TestFlight:  [Zesfy - TestFlight](https://testflight.apple.com/join/vsr4s4L1)",App
+1bnicw7,"Struggling with Productivity/ ""ADHD"" management Apps - Need Help Please!",Mkhlmnn-1,16,0.95,34,2024-03-25 22:15:24,https://www.reddit.com/r/ProductivityApps/comments/1bnicw7/struggling_with_productivity_adhd_management_apps/,https://www.reddit.com/r/ProductivityApps/comments/1bnicw7/struggling_with_productivity_adhd_management_apps/,True," TLDR; I have ADHD and need help finding an iOS app for daily life management. 
+
+Essentially a daily planner app with calendar view that has alarms, reminders and timers for routines. The big thing is that the alarms are more than just a notification and that the timer will ""run over"" if I exceed time to be able to track time to adjust.
+
+I have structured it is better than most I have found (RoutineFlow close second) but it's easy to miss a reminder, it doesn't track how much time I went over my routine/task, and it is easy to lose track of what I am currently doing.
+
+**Long Version:**
+
+I struggle with ADHD, I lose track of time and have a hard time focusing on priorities without external reminders. I also like tech, and  I think new apps are fun however there are so many apps out there to help with ADHD symptoms and it is overwhelming. 
+
+*My main struggles tend to be with time blindness/time management, task focus and hyperfocus on other things, and planning and remembering plans*. I would love some suggestions on apps availble on iOS that I could narrow it down to and test out instead of downloading 50 apps and not using any of them consistently due to being overwhelmed and out of time. So far the ones that have stood out to me as options that could work would be:
+
+* Structured
+* Tiimo
+* Neurolist/RoutineFlow
+* Due (bought it but doesn't seem do much other than be an alarm reminder)
+
+I don't need all of these in one app (would be awesome though) just a few that mesh well together would be nice. Here is what I am want from the app if possible:
+
+Top NEEDS:
+
+1. Daily Planner/Routines
+2. Alarms/Reminders (Persistent is best)
+3. Timers
+4. Live activities or dynamic island notifications so I can't lose track of timers
+5. Integration with other apps e.g, shortcuts, siri, calendar, reminders, obsidian, notion, etc
+
+Top WANTS:
+
+1. Calendar
+2. Web or Windows App
+3. Pomodoro Timer (not quite same idea as above)
+4. Random focus reminders (get me ""unstuck"" from an unimportant hyperfocus)
+5. Notes/Brain dump
+
+BIG wants: a person can dream right?
+
+1. Siri integration
+2. Ai integration
+3. Either 1 or 2 that can do random ""check-in""s to see how I am doing/ on task
+
+Lastly a flow of something like this would be awesome:
+
+* setup daily planner/routines based on time of day and estimated time for that task that import into in-app or iOS calendar, shoot could even be okay with google calendar or fantastical.
+* Reminder or alarm goes off at said time and repeats until I ""start"" my task.
+* When task is started a timer goes off with a countdown of estimated time and saves how much time was taken for said task and if it was + or - estimation
+* If task runs over into other task give option to ""push"" back-to-back tasks back so they have the same amount of time, continue task with remaining time available to try and stay on schedule, or cancel task that was taken over by the previous one.
+* A pomodoro option as a task for if your task was a study session.
+* Random reminders throughout the day for a check-in to stay on task and ""self-accountability.""
+
+Thank you for all the help in advance!",Request
+1hohc54,PKM & AI Tools ,FrancescoD_ales,17,0.79,10,2024-12-29 04:10:32,https://www.reddit.com/r/ProductivityApps/comments/1hohc54/pkm_ai_tools/,https://i.redd.it/tr60hhvd3o9e1.png,False,,Guide
+1hct4e7,"I'm launching a camera to help you remember life's things (and share, extract info, search), it's called Memcam",terret,16,0.88,10,2024-12-13 00:58:46,https://www.reddit.com/r/ProductivityApps/comments/1hct4e7/im_launching_a_camera_to_help_you_remember_lifes/,https://www.reddit.com/r/ProductivityApps/comments/1hct4e7/im_launching_a_camera_to_help_you_remember_lifes/,True,"https://preview.redd.it/5fc1r2onwg6e1.png?width=1080&format=png&auto=webp&s=93403520504bcc544959756a7809cc7c65fbc25d
+
+Hi fans of productivity apps, I've been working on this for the last few months and am ready to share.
+
+It's the productivity camera I've always wanted: take a picture and it figures out what it is, pulls out important information (events, reminders, lists, contacts etc.) and then lets you search, save that information, share it, copy markdown to other apps, etc.
+
+(Works with screenshots too, or import existing photos from your main camera app).
+
+We've been testing with friends & family, and will open up a larger TestFlight soon, before offering for sale.
+
+It's called Memcam, find the waitlist and more information at [https://mem.cam](https://mem.cam/a/rpa)
+
+*iPhone (iOS 17+) to start, we'll have Android, iPad/Tablet, Web versions in the near future.*
+
+*Also starting with the US for now, we're a small company and need to figure out global AI/privacy/GDPR things in the future.*
+
+**A few examples of how I've been using it:**
+
+* Capture a screenshot or few, import them and save in my 'design inspiration' folder with names and links to those inspirations
+* Take pictures of my handwritten notes, Memcam converts them to markdown automatically, share that to Notion, Drafts, or my team chat (it also can copy rich text if you're an Apple Notes fan)
+* Snap my kid's XC schedule (handed out on paper), and it makes calendar events for 30+ dates, Memcam notifies me of those later at the time of each event, and there is a button to add all to the native calendar
+* Snap linkedIn QR codes at meetups, I've then got an A-Z contact list of every person ever captured that I can then later add to my iOS contacts when I want
+
+Anyway, take a look, if it looks interesting hit the waitlist signup!",App
+1h7yaz9,Looking for Beta Testers! Lifetime Subscription for Free!,FormalPart759,16,0.86,147,2024-12-06 15:49:01,https://www.reddit.com/r/ProductivityApps/comments/1h7yaz9/looking_for_beta_testers_lifetime_subscription/,https://i.redd.it/xn9apns1f75e1.jpeg,False,,App
+1h6up0n,ADHD + Multiple Projects + Dayjob + Life,Hairy-Inspection-794,18,0.96,35,2024-12-05 05:02:41,https://www.reddit.com/r/ProductivityApps/comments/1h6up0n/adhd_multiple_projects_dayjob_life/,https://www.reddit.com/r/ProductivityApps/comments/1h6up0n/adhd_multiple_projects_dayjob_life/,True,"HELP! What’s the best app for task scheduling, alongside project management, integration for work meetings with a disorganised brain? I am a clinical academic, currently struggling to get everything together. Read blogs and reviews but still can’t get my head around it. Lowkey panicking 🤯
+
+Would be a bonus if it can link with Siri in adding tasks when I get a random thought but couldnt write (driving)
+
+Thanks geniuses! 🙌",App
+1grg0gf,Picky about task/project management apps,apartmented,16,1.0,12,2024-11-15 03:08:28,https://www.reddit.com/r/ProductivityApps/comments/1grg0gf/picky_about_taskproject_management_apps/,https://www.reddit.com/r/ProductivityApps/comments/1grg0gf/picky_about_taskproject_management_apps/,True,"Hey y'all,
+
+I've been working on finding a task and project management tool suitable for my workflows. I've tried Trello, Notion, Todoist, and TickTick.
+
+I'm pretty picky and am hoping to find an app with all the functionality I want before I compromise. Some of my requirements will sound petty, like UI gripes, but that's my field and and ugly interface grates on me enough that I won't use a tool unless forced, and that's obviously not what I want for personal task management.
+
+I'm willing to pay for premium for what tool works for me but don't want to pay for the wrong one :"")
+
+Before I get into the tools, my ideal set up would be a Kanban board with these statuses:
+
+1. Backlog — this is my dump for everything. Some have due dates and some don't. The ones that don't might be books on my TBR list. The ones that do I want to get highlighted somehow when it's time for them to be relevant.
+2. Queue — my main 'not started' list
+3. Working — in progress
+4. Waiting — in progress however sitting with someone else for any reason and i might need to follow up
+5. Completed
+
+I'd like each of these Kanban columns to be sorted by priority—which preferably I'd be able to set myself. I'd like to be able to save filtered views (by label/tag) of my Kanban into a sidebar for easy navigation.
+
+And I'd like to be able to automate tasks in my board based on due date to move between Kanban statuses.
+
+The tools and my pros and cons/dealbreakers
+
+**Trello:**
+
+* Automations! One of my favorite features I've set up for myself is a ""Backlog"" status. I have a board automation that takes anything due within 7 days from that status and moves it into my Weekly Queue status, and I work off that for the week. The Upcoming/7Day view in Todoist or TickTick would work for this, if I could make those views Kanban instead of calendar/list
+* If I could have Trello with a few extra features I wouldn't be here making this post.
+
+*BUT*
+
+* No iOS phone widget that shows Today's tasks. Trello's only has a quick add widget. This is a dealbreaker. I need that Today/task view on my home screen.
+* No sidebar to easily navigate between labels' filter views. Rather than just filtering my view manually when I want, I'd love to be able to view my tasks in list view for a label too and save the filter in a sidebar.
+* Only way to add priority flags is with a power-up, which means I can't sort/filter on it.
+* Can't just #/@ a label or due date onto a task, have to point and click it. Automations can fix this but it wouldn't remove that text from the title of the task after adding the tag, the way TickTick and Todoist do.
+
+**TickTick**
+
+* I love the sidebar and UI (task details on the right instead of a pop-up)
+* I can sort my main Tasks' Kanban/board view by Tag
+
+*BUT*
+
+* Checking a task off does not move it to the Completed column (or vice versa) in Board/Kanban view and there's no way to set up an automation for it, afaik
+* 7-day view is split by day when I would really want this to be Kanban. (Could create a custom filter for this using premium? idk)
+* The priority colorings are sooooo ugly and I can't change them. I rly wish I could change the priority labels as well (mine are based on impact, while due date takes care of urgency).
+
+**Todoist**
+
+* Being able to favorite filters onto the sidebar is amazing and makes things so navigable
+
+*BUT*
+
+* it looks like I can't easily (without writing some workaround filter query?), set up a Kanban view of specific labels only.
+* Kanbanist looks like it can help me maybe.. but there's no desktop app
+* Same gripe about the priority colorings and labels
+
+**Notion**
+
+* It's great, customizable and automatable.
+
+*BUT*
+
+* I have to keep configuring everything to the point of it being annoying to manage. I rly don't want to fall into a ""bed's not made"" sinkhole here where I just stop task management because it's overwhelming.
+* Phone widget isn't exactly a to-do list view.
+* If I can find something that natively does what Notion can without me having to do it, that'd be best.
+
+If anyone has any recommendations, other apps I can check out (Asana, Clickup?) etc, that would be wonderful. I project-ify my own life, hobbies included, to combat the fact that I'm pretty forgetful and procrastinate a lot, so I rly want to do myself a favor and get this right so I can use this tool long-term. Thank you!",Request
+1gpdgwd,What kind of calendar app do you all use?,PotatoSaburo,16,1.0,52,2024-11-12 10:47:31,https://www.reddit.com/r/ProductivityApps/comments/1gpdgwd/what_kind_of_calendar_app_do_you_all_use/,https://www.reddit.com/r/ProductivityApps/comments/1gpdgwd/what_kind_of_calendar_app_do_you_all_use/,True,"I have tried beautifully designed apps like Cron (Notion Calendar) and Amie at some point, but they didn't stick, and I ended up going back to Google Calendar. What calendar app do you all use?",
+1f08xdd,"HelloHabit Summer Update - New widget options, custom units, website app, & more!",hellohabit,15,0.9,3,2024-08-24 21:40:29,https://www.reddit.com/r/ProductivityApps/comments/1f08xdd/hellohabit_summer_update_new_widget_options/,https://www.reddit.com/gallery/1f08xdd,False,,App
+1ec6l7q,Pokémon for Productivity!,MiltonSSR,14,0.77,7,2024-07-26 02:59:55,https://www.reddit.com/r/ProductivityApps/comments/1ec6l7q/pokémon_for_productivity/,https://www.youtube.com/watch?v=4TZuiFVUFnQ,False,,
+1d22h1l,Apps with gamification elements for goals/habits,NetaVespa,17,1.0,27,2024-05-28 02:42:56,https://www.reddit.com/r/ProductivityApps/comments/1d22h1l/apps_with_gamification_elements_for_goalshabits/,https://www.reddit.com/r/ProductivityApps/comments/1d22h1l/apps_with_gamification_elements_for_goalshabits/,True,Probably you can recommend me some beautifully designed apps that gamify goal-setting and habit-building with a focus on rewards. Something like WaterDo. I find it much easier and more motivating to stick to my goals when there's a fun/ rewarding element involved.,App
+1cffh9r,Rize.io alternatives,dropscheme,17,1.0,16,2024-04-29 01:28:52,https://www.reddit.com/r/ProductivityApps/comments/1cffh9r/rizeio_alternatives/,https://www.reddit.com/r/ProductivityApps/comments/1cffh9r/rizeio_alternatives/,True,"I just tried Rize.io, I loved how many statistics it gives me, blocking layer and classification options for my apps and projects. Unfortunately, I can't afford its cost. Do you have any good alternative or may I just pay for it? Also, I would love to have a 30 day trial or something to be really convinced about buying it....",
+1c4pvri,"Just wanted to share a completely free, beautifully simple yet powerful (& optionally social) workout tracker I built (description & links in comments)",gj26185,17,0.9,9,2024-04-15 21:32:03,https://www.reddit.com/r/ProductivityApps/comments/1c4pvri/just_wanted_to_share_a_completely_free/,https://i.redd.it/3905ayqz1ouc1.png,False,,
+1c0km9q,"Which to-do list app is easy to input new tasks, add priority and tags and allocate dates? I prefer less to 2-3 clicks fo do any of these jobs and can drag tasks around.",warrenwai,16,0.95,29,2024-04-10 18:11:00,https://www.reddit.com/r/ProductivityApps/comments/1c0km9q/which_todo_list_app_is_easy_to_input_new_tasks/,https://www.reddit.com/r/ProductivityApps/comments/1c0km9q/which_todo_list_app_is_easy_to_input_new_tasks/,True,I want an app that is minimalist and easy to operate and without much learning curve. Any recommendations? ,
+1i1n2j5,Currently right now 🤣😭,Next_Yogurtcloset876,16,0.9,2,2025-01-15 07:43:15,https://www.reddit.com/r/ProductivityApps/comments/1i1n2j5/currently_right_now/,https://i.redd.it/aox6unxmg2de1.jpeg,False,,App
+1hzo1yj,Made this infographic directly from my note,PictureBeginning8369,15,1.0,0,2025-01-12 20:10:09,https://www.reddit.com/r/ProductivityApps/comments/1hzo1yj/made_this_infographic_directly_from_my_note/,https://i.redd.it/pi8tap6drkce1.jpeg,False,,App
+1gmhqfp,"TODO apps are cool, but what about decisions? ",Comprehensive-Set-77,15,0.86,33,2024-11-08 18:19:07,https://www.reddit.com/r/ProductivityApps/comments/1gmhqfp/todo_apps_are_cool_but_what_about_decisions/,https://www.reddit.com/r/ProductivityApps/comments/1gmhqfp/todo_apps_are_cool_but_what_about_decisions/,True,"I see a lot of people mentioning TODOS and prioritisation etc. What about decision making, everything starts with a decision even prioritisation! A or B?
+
+Do you guys use any tools? Or system? ",
+1gkbpdl,We’ve got reviewed by Tool Finder!,demind-inc,16,1.0,6,2024-11-05 22:40:16,https://www.reddit.com/r/ProductivityApps/comments/1gkbpdl/weve_got_reviewed_by_tool_finder/,https://www.reddit.com/r/ProductivityApps/comments/1gkbpdl/weve_got_reviewed_by_tool_finder/,True,"My friends and I have been working on Lifestack—a calendar app that uses health data from wearables to make daily planning smarter—for about a year, and I’m thrilled to share that [it’s just been reviewed by Francesco](https://youtu.be/_MK0OZhbrSg?si=LBOWYL9i8TC5bGHQ), aka Keep Productive, aka Tool Finder!
+
+I’ve been a longtime fan of his YouTube channel, so it’s a huge honor! As he mentioned in his review, we’re still early in the journey, but we’re committed to making it even better.
+
+Who’s your favorite productivity influencer? Let me know! 😆",
+1gchd2b,How Do You Find AI Tools That Meet Your Needs?,BabelFishComedy,16,1.0,8,2024-10-26 15:07:00,https://www.reddit.com/r/ProductivityApps/comments/1gchd2b/how_do_you_find_ai_tools_that_meet_your_needs/,https://www.reddit.com/r/ProductivityApps/comments/1gchd2b/how_do_you_find_ai_tools_that_meet_your_needs/,True,How do you find AI tools that actually match what you’re looking for? It feels like I’m always sifting through so much random stuff. Are there any tips or websites you use to narrow down your search and find tools that truly fit your needs? I’d love to hear your suggestions!,
+1gahuzm,Made an AI accountability buddy that texts me throughout the day to keep me on track. Would you use something like this?,Ramisugar,16,0.9,24,2024-10-24 00:02:58,https://www.reddit.com/r/ProductivityApps/comments/1gahuzm/made_an_ai_accountability_buddy_that_texts_me/,https://i.redd.it/oi4c0sg2vjwd1.jpeg,False,,App
+1fltqtj,most used productivity apps of GenZ working in tech/startups?,Cristina-Mallqui,14,0.8,26,2024-09-21 08:43:56,https://www.reddit.com/r/ProductivityApps/comments/1fltqtj/most_used_productivity_apps_of_genz_working_in/,https://www.reddit.com/r/ProductivityApps/comments/1fltqtj/most_used_productivity_apps_of_genz_working_in/,True,"Hi would love to know what do you use when you have a chaotic life like is working at startups.
+
+personally i use GCalendar, Apple Notes, Slack and a Notebook. 
+
+Notebook gives me the freedom to combine notes, ideas, tasks and everything that can happen in only one meeting when working at a startup. 
+
+what do you use?",
+1flemxp,How I Took Back Control of My Screen Time – and Built an App to Help Others Do the Same [Get 1 year for FREE],Express_Item_554,15,0.94,51,2024-09-20 20:52:56,https://www.reddit.com/r/ProductivityApps/comments/1flemxp/how_i_took_back_control_of_my_screen_time_and/,https://www.reddit.com/r/ProductivityApps/comments/1flemxp/how_i_took_back_control_of_my_screen_time_and/,True,"Like a lot of people, I was constantly distracted by social media and found myself losing hours to my phone. I’d work late into the night to make up for time lost, which became exhausting. On top of that, as a parent, I couldn’t help but think about the kind of future my nearly 4-year-old son would grow up in—where everyone is glued to their screens.
+
+So, I decided to make a change, and that led to building an app that could help me and others.
+
+**Introducing Naze: The App That Makes You Reflect Before You Scroll**
+
+Instead of just blocking apps or limiting your screen time, Naze does something different—it asks you a simple but powerful question: *Why do you want to open this app?*
+
+This question is based on principles from cognitive behavioral therapy. It's designed to make you pause and think about whether you *really* need to open that social media app. For me, this reflection led to cutting out unnecessary use 95% of the time—and focusing on what truly matters.
+
+**Why I Built Naze**
+
+The idea behind Naze came from my deep concern about digital distractions. I wanted to create something that could help people regain control of their time and attention, especially in today’s world where our focus is constantly under attack.
+
+This is more than just a project for me — it’s my life mission to create tools that help people reduce digital distractions and focus on what truly matters.
+
+**Try Naze and Take Control of Your Time**
+
+I'm giving away one year of Naze for free to everyone who likes and comments on this post. I have a limited number of promo codes, so don't hesitate!
+
+Download it there – [https://apps.apple.com/pl/app/naze-screen-time-control/id6474093604](https://apps.apple.com/pl/app/naze-screen-time-control/id6474093604)",
+1e9pl3a,Anyone know of a good app to gamify my todo list at work? If you have adhd and/or depression and get a lot done at work I’d love to hear any tips or apps you use. ,Fair-Bluebird-253,15,0.86,22,2024-07-23 02:41:38,https://www.reddit.com/r/ProductivityApps/comments/1e9pl3a/anyone_know_of_a_good_app_to_gamify_my_todo_list/,https://www.reddit.com/r/ProductivityApps/comments/1e9pl3a/anyone_know_of_a_good_app_to_gamify_my_todo_list/,True,I’d love to find a gamified todo list I can use at work. I would prefer it be on desktop so I don’t have to check my phone. I have ADHD and depression and I’m struggling to manage the big projects I have going on at work. If anyone has any tips please let me know.,
+1dnt7tu,Am I the only one whose inbox is full of newsletters that they want to read but never do? I built this for us,kellmell42,16,1.0,7,2024-06-25 06:11:51,https://www.reddit.com/r/ProductivityApps/comments/1dnt7tu/am_i_the_only_one_whose_inbox_is_full_of/,https://hotsuto.com/,False,,App
+1djkqx3,I just launched my app Totem to help me focus with a full screen progress bar,Kinslaer,16,0.9,3,2024-06-19 20:07:15,https://www.reddit.com/r/ProductivityApps/comments/1djkqx3/i_just_launched_my_app_totem_to_help_me_focus/,https://i.redd.it/q8tjyinthj7d1.png,False,,
